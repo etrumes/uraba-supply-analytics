@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Generación sintética (regenerable con semilla fija)
+data/synthetic/output/
+
+# IDE / OS
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
+
+# Opcional: PDF grande si se regenera desde script
+# docs/BITACORA-Y-GUIA-PASO-A-PASO.pdf
