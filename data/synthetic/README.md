@@ -8,6 +8,8 @@
 
 ## Uso
 
+Ruta del proyecto: `C:\Users\Edwin Trujillo\Documents\uraba-supply-analytics`
+
 Desde la raíz del repositorio:
 
 ```powershell

@@ -15,7 +15,7 @@ El proyecto ya tiene **Git inicializado** y un commit en la rama `main`.
 En PowerShell:
 
 ```powershell
-cd "C:\Users\Edwin Trujillo\uraba-supply-analytics"
+cd "C:\Users\Edwin Trujillo\Documents\uraba-supply-analytics"
 git remote add origin https://github.com/etrumes/uraba-supply-analytics.git
 git push -u origin main
 ```
