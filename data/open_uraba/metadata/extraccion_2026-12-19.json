@@ -1,0 +1,47 @@
+{
+  "extracted_at_utc": "2026-12-19T14:00:00Z",
+  "data_authenticity_class": "aggregator_open_and_official_open",
+  "is_demonstration_only": false,
+  "sources": [
+    {
+      "source_system": "uraba_org",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Uraba.org, a partir de DANE / ICFES / DNP según cada archivo",
+      "files": [
+        {
+          "path": "uraba_org/municipio_apartado.csv",
+          "url": "https://uraba.org/datos/descargas/municipio-apartado.csv"
+        },
+        {
+          "path": "uraba_org/poblacion_total_uraba.csv",
+          "url": "https://uraba.org/datos/descargas/poblacion-total.csv"
+        },
+        {
+          "path": "uraba_org/pobreza_ipm_censal_uraba.csv",
+          "url": "https://uraba.org/datos/descargas/pobreza-ipm-censal.csv"
+        },
+        {
+          "path": "uraba_org/saber11_global_promedio_uraba.csv",
+          "url": "https://uraba.org/datos/descargas/saber11-global-promedio.csv"
+        }
+      ]
+    },
+    {
+      "source_system": "datos_gov_co",
+      "license": "Ver portal datos.gov.co por dataset",
+      "files": [
+        {
+          "path": "datos_gov_co/poblacion_antioquia_apartado_evm3-92yw.csv",
+          "dataset_id": "evm3-92yw",
+          "url": "https://www.datos.gov.co/resource/evm3-92yw.csv?$limit=5000&$where=nombremunicipio='Apartadó'"
+        },
+        {
+          "path": "datos_gov_co/secop2_procesos_apartado_p6dx-8zbt.csv",
+          "dataset_id": "p6dx-8zbt",
+          "url": "https://www.datos.gov.co/resource/p6dx-8zbt.csv?$limit=500&$where=ciudad_entidad='Apartadó'",
+          "note": "Muestra limitada ($limit=500) para MVP"
+        }
+      ]
+    }
+  ]
+}

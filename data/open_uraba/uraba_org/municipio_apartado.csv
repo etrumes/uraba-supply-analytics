@@ -1,0 +1,475 @@
+﻿# Apartadó (Antioquia), código DIVIPOLA 05045: los indicadores de su ficha en Uraba.org
+# Ficha: https://uraba.org/datos/municipios/apartado
+# Fuente: Departamento Nacional de Planeación (DNP) · TerriData · Indicadores territoriales | Licencia de la fuente: Política de datos abiertos del DNP: se pueden usar, transformar y redistribuir los datos citando la fuente (terridata.dnp.gov.co, sección Privacidad).
+# Fuente: Departamento Administrativo Nacional de Estadística (DANE) · DANE · Proyecciones y retroproyecciones de población municipal (Censo 2018) | Licencia de la fuente: Términos y condiciones del portal del DANE: se autoriza el uso, la transformación y el análisis citando «Fuente: Departamento Administrativo Nacional de Estadística: www.dane.gov.co».
+# Fuente: Instituto Colombiano para la Evaluación de la Educación (ICFES) · ICFES · Resultados Saber 11 | Licencia de la fuente: Datos públicos del ICFES (DataIcfes): bases anonimizadas que se pueden compartir. Hasta 2022 también están en datos.gov.co (kgxf-xxbe) con licencia CC BY-SA 4.0.
+# Licencia de estos datos: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Cite a Uraba.org y a la fuente de cada indicador.
+# Cita sugerida: Uraba.org (2026), Apartadó: datos e indicadores. https://uraba.org/datos/municipios/apartado
+# La definición y las limitaciones de cada indicador están en su propio CSV de /datos/descargas/.
+# Un valor vacío es «sin dato» (ver motivo_sin_dato), nunca cero. Decimales con punto.
+indicador_id,indicador,codigo_divipola,municipio,periodo,valor,unidad,estado_dato,motivo_sin_dato,fecha_corte,fuente_id
+educacion-cobertura-neta-basica,Cobertura neta en educación básica,05045,Apartadó,2015,98.29,porcentaje,definitivo,,2015-12-31,dnp-terridata
+educacion-cobertura-neta-basica,Cobertura neta en educación básica,05045,Apartadó,2016,96.55,porcentaje,definitivo,,2016-12-31,dnp-terridata
+educacion-cobertura-neta-basica,Cobertura neta en educación básica,05045,Apartadó,2017,95.85,porcentaje,definitivo,,2017-12-31,dnp-terridata
+educacion-cobertura-neta-basica,Cobertura neta en educación básica,05045,Apartadó,2018,93.93,porcentaje,definitivo,,2018-12-31,dnp-terridata
+educacion-cobertura-neta-basica,Cobertura neta en educación básica,05045,Apartadó,2019,92.07,porcentaje,definitivo,,2019-12-31,dnp-terridata
+educacion-cobertura-neta-basica,Cobertura neta en educación básica,05045,Apartadó,2020,90.41,porcentaje,definitivo,,2020-12-31,dnp-terridata
+educacion-cobertura-neta-basica,Cobertura neta en educación básica,05045,Apartadó,2021,88.35,porcentaje,definitivo,,2021-12-31,dnp-terridata
+educacion-cobertura-neta-basica,Cobertura neta en educación básica,05045,Apartadó,2022,85.59,porcentaje,definitivo,,2022-12-31,dnp-terridata
+educacion-cobertura-neta-basica,Cobertura neta en educación básica,05045,Apartadó,2023,81.58,porcentaje,definitivo,,2023-12-31,dnp-terridata
+educacion-cobertura-neta-basica,Cobertura neta en educación básica,05045,Apartadó,2024,80.15,porcentaje,definitivo,,2024-12-31,dnp-terridata
+educacion-cobertura-neta-media,Cobertura neta en educación media,05045,Apartadó,2015,38.1,porcentaje,definitivo,,2015-12-31,dnp-terridata
+educacion-cobertura-neta-media,Cobertura neta en educación media,05045,Apartadó,2016,43.92,porcentaje,definitivo,,2016-12-31,dnp-terridata
+educacion-cobertura-neta-media,Cobertura neta en educación media,05045,Apartadó,2017,45.62,porcentaje,definitivo,,2017-12-31,dnp-terridata
+educacion-cobertura-neta-media,Cobertura neta en educación media,05045,Apartadó,2018,42.73,porcentaje,definitivo,,2018-12-31,dnp-terridata
+educacion-cobertura-neta-media,Cobertura neta en educación media,05045,Apartadó,2019,45.5,porcentaje,definitivo,,2019-12-31,dnp-terridata
+educacion-cobertura-neta-media,Cobertura neta en educación media,05045,Apartadó,2020,50.92,porcentaje,definitivo,,2020-12-31,dnp-terridata
+educacion-cobertura-neta-media,Cobertura neta en educación media,05045,Apartadó,2021,54.65,porcentaje,definitivo,,2021-12-31,dnp-terridata
+educacion-cobertura-neta-media,Cobertura neta en educación media,05045,Apartadó,2022,57.86,porcentaje,definitivo,,2022-12-31,dnp-terridata
+educacion-cobertura-neta-media,Cobertura neta en educación media,05045,Apartadó,2023,58.34,porcentaje,definitivo,,2023-12-31,dnp-terridata
+educacion-cobertura-neta-media,Cobertura neta en educación media,05045,Apartadó,2024,57.34,porcentaje,definitivo,,2024-12-31,dnp-terridata
+educacion-transito-inmediato-superior,Tránsito inmediato a la educación superior,05045,Apartadó,2015,45.25,porcentaje,definitivo,,2015-12-31,dnp-terridata
+educacion-transito-inmediato-superior,Tránsito inmediato a la educación superior,05045,Apartadó,2016,42.73,porcentaje,definitivo,,2016-12-31,dnp-terridata
+educacion-transito-inmediato-superior,Tránsito inmediato a la educación superior,05045,Apartadó,2017,48.83,porcentaje,definitivo,,2017-12-31,dnp-terridata
+educacion-transito-inmediato-superior,Tránsito inmediato a la educación superior,05045,Apartadó,2018,45.26,porcentaje,definitivo,,2018-12-31,dnp-terridata
+educacion-transito-inmediato-superior,Tránsito inmediato a la educación superior,05045,Apartadó,2019,42.72,porcentaje,definitivo,,2019-12-31,dnp-terridata
+educacion-transito-inmediato-superior,Tránsito inmediato a la educación superior,05045,Apartadó,2020,38.04,porcentaje,definitivo,,2020-12-31,dnp-terridata
+educacion-transito-inmediato-superior,Tránsito inmediato a la educación superior,05045,Apartadó,2021,39.0,porcentaje,definitivo,,2021-12-31,dnp-terridata
+educacion-transito-inmediato-superior,Tránsito inmediato a la educación superior,05045,Apartadó,2022,42.33,porcentaje,definitivo,,2022-12-31,dnp-terridata
+educacion-transito-inmediato-superior,Tránsito inmediato a la educación superior,05045,Apartadó,2023,43.57,porcentaje,definitivo,,2023-12-31,dnp-terridata
+educacion-transito-inmediato-superior,Tránsito inmediato a la educación superior,05045,Apartadó,2024,48.54,porcentaje,preliminar,,2024-12-31,dnp-terridata
+finanzas-indice-desempeno-fiscal,Índice de desempeño fiscal,05045,Apartadó,2020,52.68,puntos,definitivo,,2020-12-31,dnp-terridata
+finanzas-indice-desempeno-fiscal,Índice de desempeño fiscal,05045,Apartadó,2021,57.67,puntos,definitivo,,2021-12-31,dnp-terridata
+finanzas-indice-desempeno-fiscal,Índice de desempeño fiscal,05045,Apartadó,2022,61.17,puntos,definitivo,,2022-12-31,dnp-terridata
+finanzas-indice-desempeno-fiscal,Índice de desempeño fiscal,05045,Apartadó,2023,52.1,puntos,definitivo,,2023-12-31,dnp-terridata
+finanzas-indice-desempeno-fiscal,Índice de desempeño fiscal,05045,Apartadó,2024,51.38,puntos,definitivo,,2024-12-31,dnp-terridata
+finanzas-ingresos-tributarios-per-capita,Ingresos tributarios por habitante,05045,Apartadó,2015,234742.98,COP,definitivo,,2015-12-31,dnp-terridata
+finanzas-ingresos-tributarios-per-capita,Ingresos tributarios por habitante,05045,Apartadó,2016,282030.19,COP,definitivo,,2016-12-31,dnp-terridata
+finanzas-ingresos-tributarios-per-capita,Ingresos tributarios por habitante,05045,Apartadó,2017,278471.0,COP,definitivo,,2017-12-31,dnp-terridata
+finanzas-ingresos-tributarios-per-capita,Ingresos tributarios por habitante,05045,Apartadó,2018,281252.88,COP,definitivo,,2018-12-31,dnp-terridata
+finanzas-ingresos-tributarios-per-capita,Ingresos tributarios por habitante,05045,Apartadó,2019,358985.94,COP,definitivo,,2019-12-31,dnp-terridata
+finanzas-ingresos-tributarios-per-capita,Ingresos tributarios por habitante,05045,Apartadó,2020,314048.53,COP,definitivo,,2020-12-31,dnp-terridata
+finanzas-ingresos-tributarios-per-capita,Ingresos tributarios por habitante,05045,Apartadó,2021,377787.41,COP,definitivo,,2021-12-31,dnp-terridata
+finanzas-ingresos-tributarios-per-capita,Ingresos tributarios por habitante,05045,Apartadó,2022,384760.44,COP,definitivo,,2022-12-31,dnp-terridata
+finanzas-ingresos-tributarios-per-capita,Ingresos tributarios por habitante,05045,Apartadó,2023,435473.63,COP,definitivo,,2023-12-31,dnp-terridata
+finanzas-ingresos-tributarios-per-capita,Ingresos tributarios por habitante,05045,Apartadó,2024,455101.13,COP,definitivo,,2024-12-31,dnp-terridata
+poblacion-cabecera,Población en la cabecera municipal,05045,Apartadó,1985,28526,personas,definitivo,,1985-06-30,dane-proyecciones-poblacion
+poblacion-cabecera,Población en la cabecera municipal,05045,Apartadó,1986,30606,personas,definitivo,,1986-06-30,dane-proyecciones-poblacion
+poblacion-cabecera,Población en la cabecera municipal,05045,Apartadó,1987,32764,personas,definitivo,,1987-06-30,dane-proyecciones-poblacion
+poblacion-cabecera,Población en la cabecera municipal,05045,Apartadó,1988,34930,personas,definitivo,,1988-06-30,dane-proyecciones-poblacion
+poblacion-cabecera,Población en la cabecera municipal,05045,Apartadó,1989,37119,personas,definitivo,,1989-06-30,dane-proyecciones-poblacion
+poblacion-cabecera,Población en la cabecera municipal,05045,Apartadó,1990,39294,personas,definitivo,,1990-06-30,dane-proyecciones-poblacion
+poblacion-cabecera,Población en la cabecera municipal,05045,Apartadó,1991,41447,personas,definitivo,,1991-06-30,dane-proyecciones-poblacion
+poblacion-cabecera,Población en la cabecera municipal,05045,Apartadó,1992,43602,personas,definitivo,,1992-06-30,dane-proyecciones-poblacion
+poblacion-cabecera,Población en la cabecera municipal,05045,Apartadó,1993,45790,personas,definitivo,,1993-06-30,dane-proyecciones-poblacion
+poblacion-cabecera,Población en la cabecera municipal,05045,Apartadó,1994,47908,personas,definitivo,,1994-06-30,dane-proyecciones-poblacion
+poblacion-cabecera,Población en la cabecera municipal,05045,Apartadó,1995,50066,personas,definitivo,,1995-06-30,dane-proyecciones-poblacion
+poblacion-cabecera,Población en la cabecera municipal,05045,Apartadó,1996,52260,personas,definitivo,,1996-06-30,dane-proyecciones-poblacion
+poblacion-cabecera,Población en la cabecera municipal,05045,Apartadó,1997,54334,personas,definitivo,,1997-06-30,dane-proyecciones-poblacion
+poblacion-cabecera,Población en la cabecera municipal,05045,Apartadó,1998,56514,personas,definitivo,,1998-06-30,dane-proyecciones-poblacion
+poblacion-cabecera,Población en la cabecera municipal,05045,Apartadó,1999,58674,personas,definitivo,,1999-06-30,dane-proyecciones-poblacion
+poblacion-cabecera,Población en la cabecera municipal,05045,Apartadó,2000,60823,personas,definitivo,,2000-06-30,dane-proyecciones-poblacion
+poblacion-cabecera,Población en la cabecera municipal,05045,Apartadó,2001,62953,personas,definitivo,,2001-06-30,dane-proyecciones-poblacion
+poblacion-cabecera,Población en la cabecera municipal,05045,Apartadó,2002,65038,personas,definitivo,,2002-06-30,dane-proyecciones-poblacion
+poblacion-cabecera,Población en la cabecera municipal,05045,Apartadó,2003,67113,personas,definitivo,,2003-06-30,dane-proyecciones-poblacion
+poblacion-cabecera,Población en la cabecera municipal,05045,Apartadó,2004,69159,personas,definitivo,,2004-06-30,dane-proyecciones-poblacion
+poblacion-cabecera,Población en la cabecera municipal,05045,Apartadó,2005,71208,personas,definitivo,,2005-06-30,dane-proyecciones-poblacion
+poblacion-cabecera,Población en la cabecera municipal,05045,Apartadó,2006,73254,personas,definitivo,,2006-06-30,dane-proyecciones-poblacion
+poblacion-cabecera,Población en la cabecera municipal,05045,Apartadó,2007,75274,personas,definitivo,,2007-06-30,dane-proyecciones-poblacion
+poblacion-cabecera,Población en la cabecera municipal,05045,Apartadó,2008,77294,personas,definitivo,,2008-06-30,dane-proyecciones-poblacion
+poblacion-cabecera,Población en la cabecera municipal,05045,Apartadó,2009,79321,personas,definitivo,,2009-06-30,dane-proyecciones-poblacion
+poblacion-cabecera,Población en la cabecera municipal,05045,Apartadó,2010,81372,personas,definitivo,,2010-06-30,dane-proyecciones-poblacion
+poblacion-cabecera,Población en la cabecera municipal,05045,Apartadó,2011,83440,personas,definitivo,,2011-06-30,dane-proyecciones-poblacion
+poblacion-cabecera,Población en la cabecera municipal,05045,Apartadó,2012,85424,personas,definitivo,,2012-06-30,dane-proyecciones-poblacion
+poblacion-cabecera,Población en la cabecera municipal,05045,Apartadó,2013,87402,personas,definitivo,,2013-06-30,dane-proyecciones-poblacion
+poblacion-cabecera,Población en la cabecera municipal,05045,Apartadó,2014,89401,personas,definitivo,,2014-06-30,dane-proyecciones-poblacion
+poblacion-cabecera,Población en la cabecera municipal,05045,Apartadó,2015,91400,personas,definitivo,,2015-06-30,dane-proyecciones-poblacion
+poblacion-cabecera,Población en la cabecera municipal,05045,Apartadó,2016,93523,personas,definitivo,,2016-06-30,dane-proyecciones-poblacion
+poblacion-cabecera,Población en la cabecera municipal,05045,Apartadó,2017,95815,personas,definitivo,,2017-06-30,dane-proyecciones-poblacion
+poblacion-cabecera,Población en la cabecera municipal,05045,Apartadó,2018,98457,personas,definitivo,,2018-06-30,dane-proyecciones-poblacion
+poblacion-cabecera,Población en la cabecera municipal,05045,Apartadó,2019,99436,personas,definitivo,,2019-06-30,dane-proyecciones-poblacion
+poblacion-cabecera,Población en la cabecera municipal,05045,Apartadó,2020,100588,personas,definitivo,,2020-06-30,dane-proyecciones-poblacion
+poblacion-cabecera,Población en la cabecera municipal,05045,Apartadó,2021,101749,personas,definitivo,,2021-06-30,dane-proyecciones-poblacion
+poblacion-cabecera,Población en la cabecera municipal,05045,Apartadó,2022,102662,personas,definitivo,,2022-06-30,dane-proyecciones-poblacion
+poblacion-cabecera,Población en la cabecera municipal,05045,Apartadó,2023,103539,personas,definitivo,,2023-06-30,dane-proyecciones-poblacion
+poblacion-cabecera,Población en la cabecera municipal,05045,Apartadó,2024,103476,personas,definitivo,,2024-06-30,dane-proyecciones-poblacion
+poblacion-cabecera,Población en la cabecera municipal,05045,Apartadó,2025,104385,personas,definitivo,,2025-06-30,dane-proyecciones-poblacion
+poblacion-cabecera,Población en la cabecera municipal,05045,Apartadó,2026,105207,personas,definitivo,,2026-06-30,dane-proyecciones-poblacion
+poblacion-centros-poblados-rural,Población en centros poblados y zona rural,05045,Apartadó,1985,17532,personas,definitivo,,1985-06-30,dane-proyecciones-poblacion
+poblacion-centros-poblados-rural,Población en centros poblados y zona rural,05045,Apartadó,1986,17770,personas,definitivo,,1986-06-30,dane-proyecciones-poblacion
+poblacion-centros-poblados-rural,Población en centros poblados y zona rural,05045,Apartadó,1987,17960,personas,definitivo,,1987-06-30,dane-proyecciones-poblacion
+poblacion-centros-poblados-rural,Población en centros poblados y zona rural,05045,Apartadó,1988,18119,personas,definitivo,,1988-06-30,dane-proyecciones-poblacion
+poblacion-centros-poblados-rural,Población en centros poblados y zona rural,05045,Apartadó,1989,18283,personas,definitivo,,1989-06-30,dane-proyecciones-poblacion
+poblacion-centros-poblados-rural,Población en centros poblados y zona rural,05045,Apartadó,1990,18425,personas,definitivo,,1990-06-30,dane-proyecciones-poblacion
+poblacion-centros-poblados-rural,Población en centros poblados y zona rural,05045,Apartadó,1991,18570,personas,definitivo,,1991-06-30,dane-proyecciones-poblacion
+poblacion-centros-poblados-rural,Población en centros poblados y zona rural,05045,Apartadó,1992,18696,personas,definitivo,,1992-06-30,dane-proyecciones-poblacion
+poblacion-centros-poblados-rural,Población en centros poblados y zona rural,05045,Apartadó,1993,18835,personas,definitivo,,1993-06-30,dane-proyecciones-poblacion
+poblacion-centros-poblados-rural,Población en centros poblados y zona rural,05045,Apartadó,1994,18964,personas,definitivo,,1994-06-30,dane-proyecciones-poblacion
+poblacion-centros-poblados-rural,Población en centros poblados y zona rural,05045,Apartadó,1995,19083,personas,definitivo,,1995-06-30,dane-proyecciones-poblacion
+poblacion-centros-poblados-rural,Población en centros poblados y zona rural,05045,Apartadó,1996,19220,personas,definitivo,,1996-06-30,dane-proyecciones-poblacion
+poblacion-centros-poblados-rural,Población en centros poblados y zona rural,05045,Apartadó,1997,19413,personas,definitivo,,1997-06-30,dane-proyecciones-poblacion
+poblacion-centros-poblados-rural,Población en centros poblados y zona rural,05045,Apartadó,1998,19594,personas,definitivo,,1998-06-30,dane-proyecciones-poblacion
+poblacion-centros-poblados-rural,Población en centros poblados y zona rural,05045,Apartadó,1999,19722,personas,definitivo,,1999-06-30,dane-proyecciones-poblacion
+poblacion-centros-poblados-rural,Población en centros poblados y zona rural,05045,Apartadó,2000,19870,personas,definitivo,,2000-06-30,dane-proyecciones-poblacion
+poblacion-centros-poblados-rural,Población en centros poblados y zona rural,05045,Apartadó,2001,20009,personas,definitivo,,2001-06-30,dane-proyecciones-poblacion
+poblacion-centros-poblados-rural,Población en centros poblados y zona rural,05045,Apartadó,2002,20125,personas,definitivo,,2002-06-30,dane-proyecciones-poblacion
+poblacion-centros-poblados-rural,Población en centros poblados y zona rural,05045,Apartadó,2003,20240,personas,definitivo,,2003-06-30,dane-proyecciones-poblacion
+poblacion-centros-poblados-rural,Población en centros poblados y zona rural,05045,Apartadó,2004,20364,personas,definitivo,,2004-06-30,dane-proyecciones-poblacion
+poblacion-centros-poblados-rural,Población en centros poblados y zona rural,05045,Apartadó,2005,20469,personas,definitivo,,2005-06-30,dane-proyecciones-poblacion
+poblacion-centros-poblados-rural,Población en centros poblados y zona rural,05045,Apartadó,2006,20597,personas,definitivo,,2006-06-30,dane-proyecciones-poblacion
+poblacion-centros-poblados-rural,Población en centros poblados y zona rural,05045,Apartadó,2007,20716,personas,definitivo,,2007-06-30,dane-proyecciones-poblacion
+poblacion-centros-poblados-rural,Población en centros poblados y zona rural,05045,Apartadó,2008,20830,personas,definitivo,,2008-06-30,dane-proyecciones-poblacion
+poblacion-centros-poblados-rural,Población en centros poblados y zona rural,05045,Apartadó,2009,20961,personas,definitivo,,2009-06-30,dane-proyecciones-poblacion
+poblacion-centros-poblados-rural,Población en centros poblados y zona rural,05045,Apartadó,2010,21097,personas,definitivo,,2010-06-30,dane-proyecciones-poblacion
+poblacion-centros-poblados-rural,Población en centros poblados y zona rural,05045,Apartadó,2011,21263,personas,definitivo,,2011-06-30,dane-proyecciones-poblacion
+poblacion-centros-poblados-rural,Población en centros poblados y zona rural,05045,Apartadó,2012,21409,personas,definitivo,,2012-06-30,dane-proyecciones-poblacion
+poblacion-centros-poblados-rural,Población en centros poblados y zona rural,05045,Apartadó,2013,21508,personas,definitivo,,2013-06-30,dane-proyecciones-poblacion
+poblacion-centros-poblados-rural,Población en centros poblados y zona rural,05045,Apartadó,2014,21687,personas,definitivo,,2014-06-30,dane-proyecciones-poblacion
+poblacion-centros-poblados-rural,Población en centros poblados y zona rural,05045,Apartadó,2015,21843,personas,definitivo,,2015-06-30,dane-proyecciones-poblacion
+poblacion-centros-poblados-rural,Población en centros poblados y zona rural,05045,Apartadó,2016,22032,personas,definitivo,,2016-06-30,dane-proyecciones-poblacion
+poblacion-centros-poblados-rural,Población en centros poblados y zona rural,05045,Apartadó,2017,22249,personas,definitivo,,2017-06-30,dane-proyecciones-poblacion
+poblacion-centros-poblados-rural,Población en centros poblados y zona rural,05045,Apartadó,2018,22557,personas,definitivo,,2018-06-30,dane-proyecciones-poblacion
+poblacion-centros-poblados-rural,Población en centros poblados y zona rural,05045,Apartadó,2019,21819,personas,definitivo,,2019-06-30,dane-proyecciones-poblacion
+poblacion-centros-poblados-rural,Población en centros poblados y zona rural,05045,Apartadó,2020,21076,personas,definitivo,,2020-06-30,dane-proyecciones-poblacion
+poblacion-centros-poblados-rural,Población en centros poblados y zona rural,05045,Apartadó,2021,21023,personas,definitivo,,2021-06-30,dane-proyecciones-poblacion
+poblacion-centros-poblados-rural,Población en centros poblados y zona rural,05045,Apartadó,2022,20916,personas,definitivo,,2022-06-30,dane-proyecciones-poblacion
+poblacion-centros-poblados-rural,Población en centros poblados y zona rural,05045,Apartadó,2023,20800,personas,definitivo,,2023-06-30,dane-proyecciones-poblacion
+poblacion-centros-poblados-rural,Población en centros poblados y zona rural,05045,Apartadó,2024,20947,personas,definitivo,,2024-06-30,dane-proyecciones-poblacion
+poblacion-centros-poblados-rural,Población en centros poblados y zona rural,05045,Apartadó,2025,20818,personas,definitivo,,2025-06-30,dane-proyecciones-poblacion
+poblacion-centros-poblados-rural,Población en centros poblados y zona rural,05045,Apartadó,2026,20674,personas,definitivo,,2026-06-30,dane-proyecciones-poblacion
+poblacion-hombres,Población de hombres,05045,Apartadó,1985,23835,personas,definitivo,,1985-06-30,dane-proyecciones-poblacion
+poblacion-hombres,Población de hombres,05045,Apartadó,1986,24882,personas,definitivo,,1986-06-30,dane-proyecciones-poblacion
+poblacion-hombres,Población de hombres,05045,Apartadó,1987,25969,personas,definitivo,,1987-06-30,dane-proyecciones-poblacion
+poblacion-hombres,Población de hombres,05045,Apartadó,1988,27051,personas,definitivo,,1988-06-30,dane-proyecciones-poblacion
+poblacion-hombres,Población de hombres,05045,Apartadó,1989,28078,personas,definitivo,,1989-06-30,dane-proyecciones-poblacion
+poblacion-hombres,Población de hombres,05045,Apartadó,1990,29187,personas,definitivo,,1990-06-30,dane-proyecciones-poblacion
+poblacion-hombres,Población de hombres,05045,Apartadó,1991,30207,personas,definitivo,,1991-06-30,dane-proyecciones-poblacion
+poblacion-hombres,Población de hombres,05045,Apartadó,1992,31261,personas,definitivo,,1992-06-30,dane-proyecciones-poblacion
+poblacion-hombres,Población de hombres,05045,Apartadó,1993,32380,personas,definitivo,,1993-06-30,dane-proyecciones-poblacion
+poblacion-hombres,Población de hombres,05045,Apartadó,1994,33309,personas,definitivo,,1994-06-30,dane-proyecciones-poblacion
+poblacion-hombres,Población de hombres,05045,Apartadó,1995,34292,personas,definitivo,,1995-06-30,dane-proyecciones-poblacion
+poblacion-hombres,Población de hombres,05045,Apartadó,1996,35351,personas,definitivo,,1996-06-30,dane-proyecciones-poblacion
+poblacion-hombres,Población de hombres,05045,Apartadó,1997,36367,personas,definitivo,,1997-06-30,dane-proyecciones-poblacion
+poblacion-hombres,Población de hombres,05045,Apartadó,1998,37494,personas,definitivo,,1998-06-30,dane-proyecciones-poblacion
+poblacion-hombres,Población de hombres,05045,Apartadó,1999,38516,personas,definitivo,,1999-06-30,dane-proyecciones-poblacion
+poblacion-hombres,Población de hombres,05045,Apartadó,2000,39589,personas,definitivo,,2000-06-30,dane-proyecciones-poblacion
+poblacion-hombres,Población de hombres,05045,Apartadó,2001,40691,personas,definitivo,,2001-06-30,dane-proyecciones-poblacion
+poblacion-hombres,Población de hombres,05045,Apartadó,2002,41748,personas,definitivo,,2002-06-30,dane-proyecciones-poblacion
+poblacion-hombres,Población de hombres,05045,Apartadó,2003,42795,personas,definitivo,,2003-06-30,dane-proyecciones-poblacion
+poblacion-hombres,Población de hombres,05045,Apartadó,2004,43871,personas,definitivo,,2004-06-30,dane-proyecciones-poblacion
+poblacion-hombres,Población de hombres,05045,Apartadó,2005,45039,personas,definitivo,,2005-06-30,dane-proyecciones-poblacion
+poblacion-hombres,Población de hombres,05045,Apartadó,2006,46147,personas,definitivo,,2006-06-30,dane-proyecciones-poblacion
+poblacion-hombres,Población de hombres,05045,Apartadó,2007,47252,personas,definitivo,,2007-06-30,dane-proyecciones-poblacion
+poblacion-hombres,Población de hombres,05045,Apartadó,2008,48350,personas,definitivo,,2008-06-30,dane-proyecciones-poblacion
+poblacion-hombres,Población de hombres,05045,Apartadó,2009,49466,personas,definitivo,,2009-06-30,dane-proyecciones-poblacion
+poblacion-hombres,Población de hombres,05045,Apartadó,2010,50554,personas,definitivo,,2010-06-30,dane-proyecciones-poblacion
+poblacion-hombres,Población de hombres,05045,Apartadó,2011,51611,personas,definitivo,,2011-06-30,dane-proyecciones-poblacion
+poblacion-hombres,Población de hombres,05045,Apartadó,2012,52529,personas,definitivo,,2012-06-30,dane-proyecciones-poblacion
+poblacion-hombres,Población de hombres,05045,Apartadó,2013,53447,personas,definitivo,,2013-06-30,dane-proyecciones-poblacion
+poblacion-hombres,Población de hombres,05045,Apartadó,2014,54488,personas,definitivo,,2014-06-30,dane-proyecciones-poblacion
+poblacion-hombres,Población de hombres,05045,Apartadó,2015,55559,personas,definitivo,,2015-06-30,dane-proyecciones-poblacion
+poblacion-hombres,Población de hombres,05045,Apartadó,2016,56707,personas,definitivo,,2016-06-30,dane-proyecciones-poblacion
+poblacion-hombres,Población de hombres,05045,Apartadó,2017,57970,personas,definitivo,,2017-06-30,dane-proyecciones-poblacion
+poblacion-hombres,Población de hombres,05045,Apartadó,2018,59729,personas,definitivo,,2018-06-30,dane-proyecciones-poblacion
+poblacion-hombres,Población de hombres,05045,Apartadó,2019,59834,personas,definitivo,,2019-06-30,dane-proyecciones-poblacion
+poblacion-hombres,Población de hombres,05045,Apartadó,2020,60012,personas,definitivo,,2020-06-30,dane-proyecciones-poblacion
+poblacion-hombres,Población de hombres,05045,Apartadó,2021,60557,personas,definitivo,,2021-06-30,dane-proyecciones-poblacion
+poblacion-hombres,Población de hombres,05045,Apartadó,2022,60938,personas,definitivo,,2022-06-30,dane-proyecciones-poblacion
+poblacion-hombres,Población de hombres,05045,Apartadó,2023,61305,personas,definitivo,,2023-06-30,dane-proyecciones-poblacion
+poblacion-hombres,Población de hombres,05045,Apartadó,2024,61331,personas,definitivo,,2024-06-30,dane-proyecciones-poblacion
+poblacion-hombres,Población de hombres,05045,Apartadó,2025,61712,personas,definitivo,,2025-06-30,dane-proyecciones-poblacion
+poblacion-hombres,Población de hombres,05045,Apartadó,2026,62042,personas,definitivo,,2026-06-30,dane-proyecciones-poblacion
+poblacion-mujeres,Población de mujeres,05045,Apartadó,1985,22223,personas,definitivo,,1985-06-30,dane-proyecciones-poblacion
+poblacion-mujeres,Población de mujeres,05045,Apartadó,1986,23494,personas,definitivo,,1986-06-30,dane-proyecciones-poblacion
+poblacion-mujeres,Población de mujeres,05045,Apartadó,1987,24755,personas,definitivo,,1987-06-30,dane-proyecciones-poblacion
+poblacion-mujeres,Población de mujeres,05045,Apartadó,1988,25998,personas,definitivo,,1988-06-30,dane-proyecciones-poblacion
+poblacion-mujeres,Población de mujeres,05045,Apartadó,1989,27324,personas,definitivo,,1989-06-30,dane-proyecciones-poblacion
+poblacion-mujeres,Población de mujeres,05045,Apartadó,1990,28532,personas,definitivo,,1990-06-30,dane-proyecciones-poblacion
+poblacion-mujeres,Población de mujeres,05045,Apartadó,1991,29810,personas,definitivo,,1991-06-30,dane-proyecciones-poblacion
+poblacion-mujeres,Población de mujeres,05045,Apartadó,1992,31037,personas,definitivo,,1992-06-30,dane-proyecciones-poblacion
+poblacion-mujeres,Población de mujeres,05045,Apartadó,1993,32245,personas,definitivo,,1993-06-30,dane-proyecciones-poblacion
+poblacion-mujeres,Población de mujeres,05045,Apartadó,1994,33563,personas,definitivo,,1994-06-30,dane-proyecciones-poblacion
+poblacion-mujeres,Población de mujeres,05045,Apartadó,1995,34857,personas,definitivo,,1995-06-30,dane-proyecciones-poblacion
+poblacion-mujeres,Población de mujeres,05045,Apartadó,1996,36129,personas,definitivo,,1996-06-30,dane-proyecciones-poblacion
+poblacion-mujeres,Población de mujeres,05045,Apartadó,1997,37380,personas,definitivo,,1997-06-30,dane-proyecciones-poblacion
+poblacion-mujeres,Población de mujeres,05045,Apartadó,1998,38614,personas,definitivo,,1998-06-30,dane-proyecciones-poblacion
+poblacion-mujeres,Población de mujeres,05045,Apartadó,1999,39880,personas,definitivo,,1999-06-30,dane-proyecciones-poblacion
+poblacion-mujeres,Población de mujeres,05045,Apartadó,2000,41104,personas,definitivo,,2000-06-30,dane-proyecciones-poblacion
+poblacion-mujeres,Población de mujeres,05045,Apartadó,2001,42271,personas,definitivo,,2001-06-30,dane-proyecciones-poblacion
+poblacion-mujeres,Población de mujeres,05045,Apartadó,2002,43415,personas,definitivo,,2002-06-30,dane-proyecciones-poblacion
+poblacion-mujeres,Población de mujeres,05045,Apartadó,2003,44558,personas,definitivo,,2003-06-30,dane-proyecciones-poblacion
+poblacion-mujeres,Población de mujeres,05045,Apartadó,2004,45652,personas,definitivo,,2004-06-30,dane-proyecciones-poblacion
+poblacion-mujeres,Población de mujeres,05045,Apartadó,2005,46638,personas,definitivo,,2005-06-30,dane-proyecciones-poblacion
+poblacion-mujeres,Población de mujeres,05045,Apartadó,2006,47704,personas,definitivo,,2006-06-30,dane-proyecciones-poblacion
+poblacion-mujeres,Población de mujeres,05045,Apartadó,2007,48738,personas,definitivo,,2007-06-30,dane-proyecciones-poblacion
+poblacion-mujeres,Población de mujeres,05045,Apartadó,2008,49774,personas,definitivo,,2008-06-30,dane-proyecciones-poblacion
+poblacion-mujeres,Población de mujeres,05045,Apartadó,2009,50816,personas,definitivo,,2009-06-30,dane-proyecciones-poblacion
+poblacion-mujeres,Población de mujeres,05045,Apartadó,2010,51915,personas,definitivo,,2010-06-30,dane-proyecciones-poblacion
+poblacion-mujeres,Población de mujeres,05045,Apartadó,2011,53092,personas,definitivo,,2011-06-30,dane-proyecciones-poblacion
+poblacion-mujeres,Población de mujeres,05045,Apartadó,2012,54304,personas,definitivo,,2012-06-30,dane-proyecciones-poblacion
+poblacion-mujeres,Población de mujeres,05045,Apartadó,2013,55463,personas,definitivo,,2013-06-30,dane-proyecciones-poblacion
+poblacion-mujeres,Población de mujeres,05045,Apartadó,2014,56600,personas,definitivo,,2014-06-30,dane-proyecciones-poblacion
+poblacion-mujeres,Población de mujeres,05045,Apartadó,2015,57684,personas,definitivo,,2015-06-30,dane-proyecciones-poblacion
+poblacion-mujeres,Población de mujeres,05045,Apartadó,2016,58848,personas,definitivo,,2016-06-30,dane-proyecciones-poblacion
+poblacion-mujeres,Población de mujeres,05045,Apartadó,2017,60094,personas,definitivo,,2017-06-30,dane-proyecciones-poblacion
+poblacion-mujeres,Población de mujeres,05045,Apartadó,2018,61285,personas,definitivo,,2018-06-30,dane-proyecciones-poblacion
+poblacion-mujeres,Población de mujeres,05045,Apartadó,2019,61421,personas,definitivo,,2019-06-30,dane-proyecciones-poblacion
+poblacion-mujeres,Población de mujeres,05045,Apartadó,2020,61652,personas,definitivo,,2020-06-30,dane-proyecciones-poblacion
+poblacion-mujeres,Población de mujeres,05045,Apartadó,2021,62215,personas,definitivo,,2021-06-30,dane-proyecciones-poblacion
+poblacion-mujeres,Población de mujeres,05045,Apartadó,2022,62640,personas,definitivo,,2022-06-30,dane-proyecciones-poblacion
+poblacion-mujeres,Población de mujeres,05045,Apartadó,2023,63034,personas,definitivo,,2023-06-30,dane-proyecciones-poblacion
+poblacion-mujeres,Población de mujeres,05045,Apartadó,2024,63092,personas,definitivo,,2024-06-30,dane-proyecciones-poblacion
+poblacion-mujeres,Población de mujeres,05045,Apartadó,2025,63491,personas,definitivo,,2025-06-30,dane-proyecciones-poblacion
+poblacion-mujeres,Población de mujeres,05045,Apartadó,2026,63839,personas,definitivo,,2026-06-30,dane-proyecciones-poblacion
+poblacion-total,Población total,05045,Apartadó,1985,46058,personas,definitivo,,1985-06-30,dane-proyecciones-poblacion
+poblacion-total,Población total,05045,Apartadó,1986,48376,personas,definitivo,,1986-06-30,dane-proyecciones-poblacion
+poblacion-total,Población total,05045,Apartadó,1987,50724,personas,definitivo,,1987-06-30,dane-proyecciones-poblacion
+poblacion-total,Población total,05045,Apartadó,1988,53049,personas,definitivo,,1988-06-30,dane-proyecciones-poblacion
+poblacion-total,Población total,05045,Apartadó,1989,55402,personas,definitivo,,1989-06-30,dane-proyecciones-poblacion
+poblacion-total,Población total,05045,Apartadó,1990,57719,personas,definitivo,,1990-06-30,dane-proyecciones-poblacion
+poblacion-total,Población total,05045,Apartadó,1991,60017,personas,definitivo,,1991-06-30,dane-proyecciones-poblacion
+poblacion-total,Población total,05045,Apartadó,1992,62298,personas,definitivo,,1992-06-30,dane-proyecciones-poblacion
+poblacion-total,Población total,05045,Apartadó,1993,64625,personas,definitivo,,1993-06-30,dane-proyecciones-poblacion
+poblacion-total,Población total,05045,Apartadó,1994,66872,personas,definitivo,,1994-06-30,dane-proyecciones-poblacion
+poblacion-total,Población total,05045,Apartadó,1995,69149,personas,definitivo,,1995-06-30,dane-proyecciones-poblacion
+poblacion-total,Población total,05045,Apartadó,1996,71480,personas,definitivo,,1996-06-30,dane-proyecciones-poblacion
+poblacion-total,Población total,05045,Apartadó,1997,73747,personas,definitivo,,1997-06-30,dane-proyecciones-poblacion
+poblacion-total,Población total,05045,Apartadó,1998,76108,personas,definitivo,,1998-06-30,dane-proyecciones-poblacion
+poblacion-total,Población total,05045,Apartadó,1999,78396,personas,definitivo,,1999-06-30,dane-proyecciones-poblacion
+poblacion-total,Población total,05045,Apartadó,2000,80693,personas,definitivo,,2000-06-30,dane-proyecciones-poblacion
+poblacion-total,Población total,05045,Apartadó,2001,82962,personas,definitivo,,2001-06-30,dane-proyecciones-poblacion
+poblacion-total,Población total,05045,Apartadó,2002,85163,personas,definitivo,,2002-06-30,dane-proyecciones-poblacion
+poblacion-total,Población total,05045,Apartadó,2003,87353,personas,definitivo,,2003-06-30,dane-proyecciones-poblacion
+poblacion-total,Población total,05045,Apartadó,2004,89523,personas,definitivo,,2004-06-30,dane-proyecciones-poblacion
+poblacion-total,Población total,05045,Apartadó,2005,91677,personas,definitivo,,2005-06-30,dane-proyecciones-poblacion
+poblacion-total,Población total,05045,Apartadó,2006,93851,personas,definitivo,,2006-06-30,dane-proyecciones-poblacion
+poblacion-total,Población total,05045,Apartadó,2007,95990,personas,definitivo,,2007-06-30,dane-proyecciones-poblacion
+poblacion-total,Población total,05045,Apartadó,2008,98124,personas,definitivo,,2008-06-30,dane-proyecciones-poblacion
+poblacion-total,Población total,05045,Apartadó,2009,100282,personas,definitivo,,2009-06-30,dane-proyecciones-poblacion
+poblacion-total,Población total,05045,Apartadó,2010,102469,personas,definitivo,,2010-06-30,dane-proyecciones-poblacion
+poblacion-total,Población total,05045,Apartadó,2011,104703,personas,definitivo,,2011-06-30,dane-proyecciones-poblacion
+poblacion-total,Población total,05045,Apartadó,2012,106833,personas,definitivo,,2012-06-30,dane-proyecciones-poblacion
+poblacion-total,Población total,05045,Apartadó,2013,108910,personas,definitivo,,2013-06-30,dane-proyecciones-poblacion
+poblacion-total,Población total,05045,Apartadó,2014,111088,personas,definitivo,,2014-06-30,dane-proyecciones-poblacion
+poblacion-total,Población total,05045,Apartadó,2015,113243,personas,definitivo,,2015-06-30,dane-proyecciones-poblacion
+poblacion-total,Población total,05045,Apartadó,2016,115555,personas,definitivo,,2016-06-30,dane-proyecciones-poblacion
+poblacion-total,Población total,05045,Apartadó,2017,118064,personas,definitivo,,2017-06-30,dane-proyecciones-poblacion
+poblacion-total,Población total,05045,Apartadó,2018,121014,personas,definitivo,,2018-06-30,dane-proyecciones-poblacion
+poblacion-total,Población total,05045,Apartadó,2019,121255,personas,definitivo,,2019-06-30,dane-proyecciones-poblacion
+poblacion-total,Población total,05045,Apartadó,2020,121664,personas,definitivo,,2020-06-30,dane-proyecciones-poblacion
+poblacion-total,Población total,05045,Apartadó,2021,122772,personas,definitivo,,2021-06-30,dane-proyecciones-poblacion
+poblacion-total,Población total,05045,Apartadó,2022,123578,personas,definitivo,,2022-06-30,dane-proyecciones-poblacion
+poblacion-total,Población total,05045,Apartadó,2023,124339,personas,definitivo,,2023-06-30,dane-proyecciones-poblacion
+poblacion-total,Población total,05045,Apartadó,2024,124423,personas,definitivo,,2024-06-30,dane-proyecciones-poblacion
+poblacion-total,Población total,05045,Apartadó,2025,125203,personas,definitivo,,2025-06-30,dane-proyecciones-poblacion
+poblacion-total,Población total,05045,Apartadó,2026,125881,personas,definitivo,,2026-06-30,dane-proyecciones-poblacion
+pobreza-ipm-censal,Pobreza multidimensional (IPM),05045,Apartadó,2018,28.0,porcentaje,definitivo,,2018-12-31,dnp-terridata
+saber11-ciencias-naturales-promedio,Puntaje promedio en Ciencias naturales · Saber 11,05045,Apartadó,2014-2,46.26,puntos,definitivo,,2014-12-31,icfes-saber11
+saber11-ciencias-naturales-promedio,Puntaje promedio en Ciencias naturales · Saber 11,05045,Apartadó,2015-2,47.29,puntos,definitivo,,2015-12-31,icfes-saber11
+saber11-ciencias-naturales-promedio,Puntaje promedio en Ciencias naturales · Saber 11,05045,Apartadó,2016-2,49.15,puntos,definitivo,,2016-12-31,icfes-saber11
+saber11-ciencias-naturales-promedio,Puntaje promedio en Ciencias naturales · Saber 11,05045,Apartadó,2017-2,47.65,puntos,definitivo,,2017-12-31,icfes-saber11
+saber11-ciencias-naturales-promedio,Puntaje promedio en Ciencias naturales · Saber 11,05045,Apartadó,2018-2,44.77,puntos,definitivo,,2018-12-31,icfes-saber11
+saber11-ciencias-naturales-promedio,Puntaje promedio en Ciencias naturales · Saber 11,05045,Apartadó,2019-2,43.74,puntos,definitivo,,2019-12-31,icfes-saber11
+saber11-ciencias-naturales-promedio,Puntaje promedio en Ciencias naturales · Saber 11,05045,Apartadó,2020-2,44.61,puntos,definitivo,,2020-12-31,icfes-saber11
+saber11-ciencias-naturales-promedio,Puntaje promedio en Ciencias naturales · Saber 11,05045,Apartadó,2021-2,44.42,puntos,definitivo,,2021-12-31,icfes-saber11
+saber11-ciencias-naturales-promedio,Puntaje promedio en Ciencias naturales · Saber 11,05045,Apartadó,2022-2,46.0,puntos,definitivo,,2022-12-31,icfes-saber11
+saber11-ciencias-naturales-promedio,Puntaje promedio en Ciencias naturales · Saber 11,05045,Apartadó,2023-2,46.28,puntos,definitivo,,2023-12-31,icfes-saber11
+saber11-ciencias-naturales-promedio,Puntaje promedio en Ciencias naturales · Saber 11,05045,Apartadó,2024-2,47.13,puntos,definitivo,,2024-12-31,icfes-saber11
+saber11-ciencias-naturales-promedio,Puntaje promedio en Ciencias naturales · Saber 11,05045,Apartadó,2025-2,48.52,puntos,definitivo,,2025-12-31,icfes-saber11
+saber11-evaluados,Estudiantes evaluados en Saber 11,05045,Apartadó,1996-2,884,personas,definitivo,,1996-12-31,icfes-saber11
+saber11-evaluados,Estudiantes evaluados en Saber 11,05045,Apartadó,1997-2,884,personas,definitivo,,1997-12-31,icfes-saber11
+saber11-evaluados,Estudiantes evaluados en Saber 11,05045,Apartadó,1998-2,884,personas,definitivo,,1998-12-31,icfes-saber11
+saber11-evaluados,Estudiantes evaluados en Saber 11,05045,Apartadó,1999-2,1181,personas,definitivo,,1999-12-31,icfes-saber11
+saber11-evaluados,Estudiantes evaluados en Saber 11,05045,Apartadó,2000-2,1055,personas,definitivo,,2000-12-31,icfes-saber11
+saber11-evaluados,Estudiantes evaluados en Saber 11,05045,Apartadó,2001-2,978,personas,definitivo,,2001-12-31,icfes-saber11
+saber11-evaluados,Estudiantes evaluados en Saber 11,05045,Apartadó,2002-2,911,personas,definitivo,,2002-12-31,icfes-saber11
+saber11-evaluados,Estudiantes evaluados en Saber 11,05045,Apartadó,2003-2,984,personas,definitivo,,2003-12-31,icfes-saber11
+saber11-evaluados,Estudiantes evaluados en Saber 11,05045,Apartadó,2004-2,1070,personas,definitivo,,2004-12-31,icfes-saber11
+saber11-evaluados,Estudiantes evaluados en Saber 11,05045,Apartadó,2005-2,1145,personas,definitivo,,2005-12-31,icfes-saber11
+saber11-evaluados,Estudiantes evaluados en Saber 11,05045,Apartadó,2006-2,1221,personas,definitivo,,2006-12-31,icfes-saber11
+saber11-evaluados,Estudiantes evaluados en Saber 11,05045,Apartadó,2007-2,1263,personas,definitivo,,2007-12-31,icfes-saber11
+saber11-evaluados,Estudiantes evaluados en Saber 11,05045,Apartadó,2008-2,1361,personas,definitivo,,2008-12-31,icfes-saber11
+saber11-evaluados,Estudiantes evaluados en Saber 11,05045,Apartadó,2009-2,1300,personas,definitivo,,2009-12-31,icfes-saber11
+saber11-evaluados,Estudiantes evaluados en Saber 11,05045,Apartadó,2010-2,1473,personas,definitivo,,2010-12-31,icfes-saber11
+saber11-evaluados,Estudiantes evaluados en Saber 11,05045,Apartadó,2011-2,1572,personas,definitivo,,2011-12-31,icfes-saber11
+saber11-evaluados,Estudiantes evaluados en Saber 11,05045,Apartadó,2012-2,1491,personas,definitivo,,2012-12-31,icfes-saber11
+saber11-evaluados,Estudiantes evaluados en Saber 11,05045,Apartadó,2013-2,1309,personas,definitivo,,2013-12-31,icfes-saber11
+saber11-evaluados,Estudiantes evaluados en Saber 11,05045,Apartadó,2014-2,1336,personas,definitivo,,2014-12-31,icfes-saber11
+saber11-evaluados,Estudiantes evaluados en Saber 11,05045,Apartadó,2015-2,1342,personas,definitivo,,2015-12-31,icfes-saber11
+saber11-evaluados,Estudiantes evaluados en Saber 11,05045,Apartadó,2016-2,1453,personas,definitivo,,2016-12-31,icfes-saber11
+saber11-evaluados,Estudiantes evaluados en Saber 11,05045,Apartadó,2017-2,1688,personas,definitivo,,2017-12-31,icfes-saber11
+saber11-evaluados,Estudiantes evaluados en Saber 11,05045,Apartadó,2018-2,1691,personas,definitivo,,2018-12-31,icfes-saber11
+saber11-evaluados,Estudiantes evaluados en Saber 11,05045,Apartadó,2019-2,1785,personas,definitivo,,2019-12-31,icfes-saber11
+saber11-evaluados,Estudiantes evaluados en Saber 11,05045,Apartadó,2020-2,1714,personas,definitivo,,2020-12-31,icfes-saber11
+saber11-evaluados,Estudiantes evaluados en Saber 11,05045,Apartadó,2021-2,1781,personas,definitivo,,2021-12-31,icfes-saber11
+saber11-evaluados,Estudiantes evaluados en Saber 11,05045,Apartadó,2022-2,1776,personas,definitivo,,2022-12-31,icfes-saber11
+saber11-evaluados,Estudiantes evaluados en Saber 11,05045,Apartadó,2023-2,1884,personas,definitivo,,2023-12-31,icfes-saber11
+saber11-evaluados,Estudiantes evaluados en Saber 11,05045,Apartadó,2024-2,2006,personas,definitivo,,2024-12-31,icfes-saber11
+saber11-evaluados,Estudiantes evaluados en Saber 11,05045,Apartadó,2025-2,1803,personas,definitivo,,2025-12-31,icfes-saber11
+saber11-evaluados-no-oficial,Estudiantes evaluados en Saber 11 · colegios no oficiales,05045,Apartadó,2014-2,167,personas,definitivo,,2014-12-31,icfes-saber11
+saber11-evaluados-no-oficial,Estudiantes evaluados en Saber 11 · colegios no oficiales,05045,Apartadó,2015-2,189,personas,definitivo,,2015-12-31,icfes-saber11
+saber11-evaluados-no-oficial,Estudiantes evaluados en Saber 11 · colegios no oficiales,05045,Apartadó,2016-2,170,personas,definitivo,,2016-12-31,icfes-saber11
+saber11-evaluados-no-oficial,Estudiantes evaluados en Saber 11 · colegios no oficiales,05045,Apartadó,2017-2,163,personas,definitivo,,2017-12-31,icfes-saber11
+saber11-evaluados-no-oficial,Estudiantes evaluados en Saber 11 · colegios no oficiales,05045,Apartadó,2018-2,117,personas,definitivo,,2018-12-31,icfes-saber11
+saber11-evaluados-no-oficial,Estudiantes evaluados en Saber 11 · colegios no oficiales,05045,Apartadó,2019-2,166,personas,definitivo,,2019-12-31,icfes-saber11
+saber11-evaluados-no-oficial,Estudiantes evaluados en Saber 11 · colegios no oficiales,05045,Apartadó,2020-2,145,personas,definitivo,,2020-12-31,icfes-saber11
+saber11-evaluados-no-oficial,Estudiantes evaluados en Saber 11 · colegios no oficiales,05045,Apartadó,2021-2,194,personas,definitivo,,2021-12-31,icfes-saber11
+saber11-evaluados-no-oficial,Estudiantes evaluados en Saber 11 · colegios no oficiales,05045,Apartadó,2022-2,183,personas,definitivo,,2022-12-31,icfes-saber11
+saber11-evaluados-no-oficial,Estudiantes evaluados en Saber 11 · colegios no oficiales,05045,Apartadó,2023-2,229,personas,definitivo,,2023-12-31,icfes-saber11
+saber11-evaluados-no-oficial,Estudiantes evaluados en Saber 11 · colegios no oficiales,05045,Apartadó,2024-2,362,personas,definitivo,,2024-12-31,icfes-saber11
+saber11-evaluados-no-oficial,Estudiantes evaluados en Saber 11 · colegios no oficiales,05045,Apartadó,2025-2,344,personas,definitivo,,2025-12-31,icfes-saber11
+saber11-evaluados-oficial,Estudiantes evaluados en Saber 11 · colegios oficiales,05045,Apartadó,2014-2,1169,personas,definitivo,,2014-12-31,icfes-saber11
+saber11-evaluados-oficial,Estudiantes evaluados en Saber 11 · colegios oficiales,05045,Apartadó,2015-2,1153,personas,definitivo,,2015-12-31,icfes-saber11
+saber11-evaluados-oficial,Estudiantes evaluados en Saber 11 · colegios oficiales,05045,Apartadó,2016-2,1283,personas,definitivo,,2016-12-31,icfes-saber11
+saber11-evaluados-oficial,Estudiantes evaluados en Saber 11 · colegios oficiales,05045,Apartadó,2017-2,1525,personas,definitivo,,2017-12-31,icfes-saber11
+saber11-evaluados-oficial,Estudiantes evaluados en Saber 11 · colegios oficiales,05045,Apartadó,2018-2,1574,personas,definitivo,,2018-12-31,icfes-saber11
+saber11-evaluados-oficial,Estudiantes evaluados en Saber 11 · colegios oficiales,05045,Apartadó,2019-2,1619,personas,definitivo,,2019-12-31,icfes-saber11
+saber11-evaluados-oficial,Estudiantes evaluados en Saber 11 · colegios oficiales,05045,Apartadó,2020-2,1569,personas,definitivo,,2020-12-31,icfes-saber11
+saber11-evaluados-oficial,Estudiantes evaluados en Saber 11 · colegios oficiales,05045,Apartadó,2021-2,1587,personas,definitivo,,2021-12-31,icfes-saber11
+saber11-evaluados-oficial,Estudiantes evaluados en Saber 11 · colegios oficiales,05045,Apartadó,2022-2,1593,personas,definitivo,,2022-12-31,icfes-saber11
+saber11-evaluados-oficial,Estudiantes evaluados en Saber 11 · colegios oficiales,05045,Apartadó,2023-2,1655,personas,definitivo,,2023-12-31,icfes-saber11
+saber11-evaluados-oficial,Estudiantes evaluados en Saber 11 · colegios oficiales,05045,Apartadó,2024-2,1644,personas,definitivo,,2024-12-31,icfes-saber11
+saber11-evaluados-oficial,Estudiantes evaluados en Saber 11 · colegios oficiales,05045,Apartadó,2025-2,1459,personas,definitivo,,2025-12-31,icfes-saber11
+saber11-evaluados-rural,Estudiantes evaluados en Saber 11 · zona rural,05045,Apartadó,2014-2,242,personas,definitivo,,2014-12-31,icfes-saber11
+saber11-evaluados-rural,Estudiantes evaluados en Saber 11 · zona rural,05045,Apartadó,2015-2,210,personas,definitivo,,2015-12-31,icfes-saber11
+saber11-evaluados-rural,Estudiantes evaluados en Saber 11 · zona rural,05045,Apartadó,2016-2,199,personas,definitivo,,2016-12-31,icfes-saber11
+saber11-evaluados-rural,Estudiantes evaluados en Saber 11 · zona rural,05045,Apartadó,2017-2,217,personas,definitivo,,2017-12-31,icfes-saber11
+saber11-evaluados-rural,Estudiantes evaluados en Saber 11 · zona rural,05045,Apartadó,2018-2,231,personas,definitivo,,2018-12-31,icfes-saber11
+saber11-evaluados-rural,Estudiantes evaluados en Saber 11 · zona rural,05045,Apartadó,2019-2,182,personas,definitivo,,2019-12-31,icfes-saber11
+saber11-evaluados-rural,Estudiantes evaluados en Saber 11 · zona rural,05045,Apartadó,2020-2,288,personas,definitivo,,2020-12-31,icfes-saber11
+saber11-evaluados-rural,Estudiantes evaluados en Saber 11 · zona rural,05045,Apartadó,2021-2,292,personas,definitivo,,2021-12-31,icfes-saber11
+saber11-evaluados-rural,Estudiantes evaluados en Saber 11 · zona rural,05045,Apartadó,2022-2,281,personas,definitivo,,2022-12-31,icfes-saber11
+saber11-evaluados-rural,Estudiantes evaluados en Saber 11 · zona rural,05045,Apartadó,2023-2,293,personas,definitivo,,2023-12-31,icfes-saber11
+saber11-evaluados-rural,Estudiantes evaluados en Saber 11 · zona rural,05045,Apartadó,2024-2,262,personas,definitivo,,2024-12-31,icfes-saber11
+saber11-evaluados-rural,Estudiantes evaluados en Saber 11 · zona rural,05045,Apartadó,2025-2,269,personas,definitivo,,2025-12-31,icfes-saber11
+saber11-evaluados-urbano,Estudiantes evaluados en Saber 11 · zona urbana,05045,Apartadó,2014-2,1094,personas,definitivo,,2014-12-31,icfes-saber11
+saber11-evaluados-urbano,Estudiantes evaluados en Saber 11 · zona urbana,05045,Apartadó,2015-2,1132,personas,definitivo,,2015-12-31,icfes-saber11
+saber11-evaluados-urbano,Estudiantes evaluados en Saber 11 · zona urbana,05045,Apartadó,2016-2,1254,personas,definitivo,,2016-12-31,icfes-saber11
+saber11-evaluados-urbano,Estudiantes evaluados en Saber 11 · zona urbana,05045,Apartadó,2017-2,1471,personas,definitivo,,2017-12-31,icfes-saber11
+saber11-evaluados-urbano,Estudiantes evaluados en Saber 11 · zona urbana,05045,Apartadó,2018-2,1460,personas,definitivo,,2018-12-31,icfes-saber11
+saber11-evaluados-urbano,Estudiantes evaluados en Saber 11 · zona urbana,05045,Apartadó,2019-2,1603,personas,definitivo,,2019-12-31,icfes-saber11
+saber11-evaluados-urbano,Estudiantes evaluados en Saber 11 · zona urbana,05045,Apartadó,2020-2,1426,personas,definitivo,,2020-12-31,icfes-saber11
+saber11-evaluados-urbano,Estudiantes evaluados en Saber 11 · zona urbana,05045,Apartadó,2021-2,1489,personas,definitivo,,2021-12-31,icfes-saber11
+saber11-evaluados-urbano,Estudiantes evaluados en Saber 11 · zona urbana,05045,Apartadó,2022-2,1495,personas,definitivo,,2022-12-31,icfes-saber11
+saber11-evaluados-urbano,Estudiantes evaluados en Saber 11 · zona urbana,05045,Apartadó,2023-2,1591,personas,definitivo,,2023-12-31,icfes-saber11
+saber11-evaluados-urbano,Estudiantes evaluados en Saber 11 · zona urbana,05045,Apartadó,2024-2,1744,personas,definitivo,,2024-12-31,icfes-saber11
+saber11-evaluados-urbano,Estudiantes evaluados en Saber 11 · zona urbana,05045,Apartadó,2025-2,1534,personas,definitivo,,2025-12-31,icfes-saber11
+saber11-global-promedio,Puntaje global promedio en Saber 11,05045,Apartadó,2014-2,236.82,puntos,definitivo,,2014-12-31,icfes-saber11
+saber11-global-promedio,Puntaje global promedio en Saber 11,05045,Apartadó,2015-2,241.25,puntos,definitivo,,2015-12-31,icfes-saber11
+saber11-global-promedio,Puntaje global promedio en Saber 11,05045,Apartadó,2016-2,245.53,puntos,definitivo,,2016-12-31,icfes-saber11
+saber11-global-promedio,Puntaje global promedio en Saber 11,05045,Apartadó,2017-2,242.88,puntos,definitivo,,2017-12-31,icfes-saber11
+saber11-global-promedio,Puntaje global promedio en Saber 11,05045,Apartadó,2018-2,231.78,puntos,definitivo,,2018-12-31,icfes-saber11
+saber11-global-promedio,Puntaje global promedio en Saber 11,05045,Apartadó,2019-2,228.29,puntos,definitivo,,2019-12-31,icfes-saber11
+saber11-global-promedio,Puntaje global promedio en Saber 11,05045,Apartadó,2020-2,232.7,puntos,definitivo,,2020-12-31,icfes-saber11
+saber11-global-promedio,Puntaje global promedio en Saber 11,05045,Apartadó,2021-2,228.77,puntos,definitivo,,2021-12-31,icfes-saber11
+saber11-global-promedio,Puntaje global promedio en Saber 11,05045,Apartadó,2022-2,236.67,puntos,definitivo,,2022-12-31,icfes-saber11
+saber11-global-promedio,Puntaje global promedio en Saber 11,05045,Apartadó,2023-2,238.1,puntos,definitivo,,2023-12-31,icfes-saber11
+saber11-global-promedio,Puntaje global promedio en Saber 11,05045,Apartadó,2024-2,241.31,puntos,definitivo,,2024-12-31,icfes-saber11
+saber11-global-promedio,Puntaje global promedio en Saber 11,05045,Apartadó,2025-2,246.53,puntos,definitivo,,2025-12-31,icfes-saber11
+saber11-global-promedio-no-oficial,Puntaje global promedio en Saber 11 · colegios no oficiales,05045,Apartadó,2014-2,257.17,puntos,definitivo,,2014-12-31,icfes-saber11
+saber11-global-promedio-no-oficial,Puntaje global promedio en Saber 11 · colegios no oficiales,05045,Apartadó,2015-2,275.34,puntos,definitivo,,2015-12-31,icfes-saber11
+saber11-global-promedio-no-oficial,Puntaje global promedio en Saber 11 · colegios no oficiales,05045,Apartadó,2016-2,267.41,puntos,definitivo,,2016-12-31,icfes-saber11
+saber11-global-promedio-no-oficial,Puntaje global promedio en Saber 11 · colegios no oficiales,05045,Apartadó,2017-2,286.69,puntos,definitivo,,2017-12-31,icfes-saber11
+saber11-global-promedio-no-oficial,Puntaje global promedio en Saber 11 · colegios no oficiales,05045,Apartadó,2018-2,278.97,puntos,definitivo,,2018-12-31,icfes-saber11
+saber11-global-promedio-no-oficial,Puntaje global promedio en Saber 11 · colegios no oficiales,05045,Apartadó,2019-2,283.14,puntos,definitivo,,2019-12-31,icfes-saber11
+saber11-global-promedio-no-oficial,Puntaje global promedio en Saber 11 · colegios no oficiales,05045,Apartadó,2020-2,279.35,puntos,definitivo,,2020-12-31,icfes-saber11
+saber11-global-promedio-no-oficial,Puntaje global promedio en Saber 11 · colegios no oficiales,05045,Apartadó,2021-2,253.96,puntos,definitivo,,2021-12-31,icfes-saber11
+saber11-global-promedio-no-oficial,Puntaje global promedio en Saber 11 · colegios no oficiales,05045,Apartadó,2022-2,272.69,puntos,definitivo,,2022-12-31,icfes-saber11
+saber11-global-promedio-no-oficial,Puntaje global promedio en Saber 11 · colegios no oficiales,05045,Apartadó,2023-2,267.56,puntos,definitivo,,2023-12-31,icfes-saber11
+saber11-global-promedio-no-oficial,Puntaje global promedio en Saber 11 · colegios no oficiales,05045,Apartadó,2024-2,235.29,puntos,definitivo,,2024-12-31,icfes-saber11
+saber11-global-promedio-no-oficial,Puntaje global promedio en Saber 11 · colegios no oficiales,05045,Apartadó,2025-2,247.06,puntos,definitivo,,2025-12-31,icfes-saber11
+saber11-global-promedio-oficial,Puntaje global promedio en Saber 11 · colegios oficiales,05045,Apartadó,2014-2,233.91,puntos,definitivo,,2014-12-31,icfes-saber11
+saber11-global-promedio-oficial,Puntaje global promedio en Saber 11 · colegios oficiales,05045,Apartadó,2015-2,235.66,puntos,definitivo,,2015-12-31,icfes-saber11
+saber11-global-promedio-oficial,Puntaje global promedio en Saber 11 · colegios oficiales,05045,Apartadó,2016-2,242.63,puntos,definitivo,,2016-12-31,icfes-saber11
+saber11-global-promedio-oficial,Puntaje global promedio en Saber 11 · colegios oficiales,05045,Apartadó,2017-2,238.2,puntos,definitivo,,2017-12-31,icfes-saber11
+saber11-global-promedio-oficial,Puntaje global promedio en Saber 11 · colegios oficiales,05045,Apartadó,2018-2,228.27,puntos,definitivo,,2018-12-31,icfes-saber11
+saber11-global-promedio-oficial,Puntaje global promedio en Saber 11 · colegios oficiales,05045,Apartadó,2019-2,222.67,puntos,definitivo,,2019-12-31,icfes-saber11
+saber11-global-promedio-oficial,Puntaje global promedio en Saber 11 · colegios oficiales,05045,Apartadó,2020-2,228.38,puntos,definitivo,,2020-12-31,icfes-saber11
+saber11-global-promedio-oficial,Puntaje global promedio en Saber 11 · colegios oficiales,05045,Apartadó,2021-2,225.69,puntos,definitivo,,2021-12-31,icfes-saber11
+saber11-global-promedio-oficial,Puntaje global promedio en Saber 11 · colegios oficiales,05045,Apartadó,2022-2,232.53,puntos,definitivo,,2022-12-31,icfes-saber11
+saber11-global-promedio-oficial,Puntaje global promedio en Saber 11 · colegios oficiales,05045,Apartadó,2023-2,234.02,puntos,definitivo,,2023-12-31,icfes-saber11
+saber11-global-promedio-oficial,Puntaje global promedio en Saber 11 · colegios oficiales,05045,Apartadó,2024-2,242.64,puntos,definitivo,,2024-12-31,icfes-saber11
+saber11-global-promedio-oficial,Puntaje global promedio en Saber 11 · colegios oficiales,05045,Apartadó,2025-2,246.4,puntos,definitivo,,2025-12-31,icfes-saber11
+saber11-global-promedio-rural,Puntaje global promedio en Saber 11 · zona rural,05045,Apartadó,2014-2,237.05,puntos,definitivo,,2014-12-31,icfes-saber11
+saber11-global-promedio-rural,Puntaje global promedio en Saber 11 · zona rural,05045,Apartadó,2015-2,245.04,puntos,definitivo,,2015-12-31,icfes-saber11
+saber11-global-promedio-rural,Puntaje global promedio en Saber 11 · zona rural,05045,Apartadó,2016-2,253.26,puntos,definitivo,,2016-12-31,icfes-saber11
+saber11-global-promedio-rural,Puntaje global promedio en Saber 11 · zona rural,05045,Apartadó,2017-2,252.06,puntos,definitivo,,2017-12-31,icfes-saber11
+saber11-global-promedio-rural,Puntaje global promedio en Saber 11 · zona rural,05045,Apartadó,2018-2,231.06,puntos,definitivo,,2018-12-31,icfes-saber11
+saber11-global-promedio-rural,Puntaje global promedio en Saber 11 · zona rural,05045,Apartadó,2019-2,234.08,puntos,definitivo,,2019-12-31,icfes-saber11
+saber11-global-promedio-rural,Puntaje global promedio en Saber 11 · zona rural,05045,Apartadó,2020-2,228.09,puntos,definitivo,,2020-12-31,icfes-saber11
+saber11-global-promedio-rural,Puntaje global promedio en Saber 11 · zona rural,05045,Apartadó,2021-2,220.4,puntos,definitivo,,2021-12-31,icfes-saber11
+saber11-global-promedio-rural,Puntaje global promedio en Saber 11 · zona rural,05045,Apartadó,2022-2,231.59,puntos,definitivo,,2022-12-31,icfes-saber11
+saber11-global-promedio-rural,Puntaje global promedio en Saber 11 · zona rural,05045,Apartadó,2023-2,235.32,puntos,definitivo,,2023-12-31,icfes-saber11
+saber11-global-promedio-rural,Puntaje global promedio en Saber 11 · zona rural,05045,Apartadó,2024-2,246.12,puntos,definitivo,,2024-12-31,icfes-saber11
+saber11-global-promedio-rural,Puntaje global promedio en Saber 11 · zona rural,05045,Apartadó,2025-2,241.81,puntos,definitivo,,2025-12-31,icfes-saber11
+saber11-global-promedio-urbano,Puntaje global promedio en Saber 11 · zona urbana,05045,Apartadó,2014-2,236.77,puntos,definitivo,,2014-12-31,icfes-saber11
+saber11-global-promedio-urbano,Puntaje global promedio en Saber 11 · zona urbana,05045,Apartadó,2015-2,240.55,puntos,definitivo,,2015-12-31,icfes-saber11
+saber11-global-promedio-urbano,Puntaje global promedio en Saber 11 · zona urbana,05045,Apartadó,2016-2,244.3,puntos,definitivo,,2016-12-31,icfes-saber11
+saber11-global-promedio-urbano,Puntaje global promedio en Saber 11 · zona urbana,05045,Apartadó,2017-2,241.53,puntos,definitivo,,2017-12-31,icfes-saber11
+saber11-global-promedio-urbano,Puntaje global promedio en Saber 11 · zona urbana,05045,Apartadó,2018-2,231.9,puntos,definitivo,,2018-12-31,icfes-saber11
+saber11-global-promedio-urbano,Puntaje global promedio en Saber 11 · zona urbana,05045,Apartadó,2019-2,227.64,puntos,definitivo,,2019-12-31,icfes-saber11
+saber11-global-promedio-urbano,Puntaje global promedio en Saber 11 · zona urbana,05045,Apartadó,2020-2,233.63,puntos,definitivo,,2020-12-31,icfes-saber11
+saber11-global-promedio-urbano,Puntaje global promedio en Saber 11 · zona urbana,05045,Apartadó,2021-2,230.41,puntos,definitivo,,2021-12-31,icfes-saber11
+saber11-global-promedio-urbano,Puntaje global promedio en Saber 11 · zona urbana,05045,Apartadó,2022-2,237.62,puntos,definitivo,,2022-12-31,icfes-saber11
+saber11-global-promedio-urbano,Puntaje global promedio en Saber 11 · zona urbana,05045,Apartadó,2023-2,238.61,puntos,definitivo,,2023-12-31,icfes-saber11
+saber11-global-promedio-urbano,Puntaje global promedio en Saber 11 · zona urbana,05045,Apartadó,2024-2,240.59,puntos,definitivo,,2024-12-31,icfes-saber11
+saber11-global-promedio-urbano,Puntaje global promedio en Saber 11 · zona urbana,05045,Apartadó,2025-2,247.35,puntos,definitivo,,2025-12-31,icfes-saber11
+saber11-ingles-promedio,Puntaje promedio en Inglés · Saber 11,05045,Apartadó,2014-2,47.32,puntos,definitivo,,2014-12-31,icfes-saber11
+saber11-ingles-promedio,Puntaje promedio en Inglés · Saber 11,05045,Apartadó,2015-2,49.16,puntos,definitivo,,2015-12-31,icfes-saber11
+saber11-ingles-promedio,Puntaje promedio en Inglés · Saber 11,05045,Apartadó,2016-2,48.66,puntos,definitivo,,2016-12-31,icfes-saber11
+saber11-ingles-promedio,Puntaje promedio en Inglés · Saber 11,05045,Apartadó,2017-2,46.67,puntos,definitivo,,2017-12-31,icfes-saber11
+saber11-ingles-promedio,Puntaje promedio en Inglés · Saber 11,05045,Apartadó,2018-2,46.59,puntos,definitivo,,2018-12-31,icfes-saber11
+saber11-ingles-promedio,Puntaje promedio en Inglés · Saber 11,05045,Apartadó,2019-2,44.36,puntos,definitivo,,2019-12-31,icfes-saber11
+saber11-ingles-promedio,Puntaje promedio en Inglés · Saber 11,05045,Apartadó,2020-2,44.23,puntos,definitivo,,2020-12-31,icfes-saber11
+saber11-ingles-promedio,Puntaje promedio en Inglés · Saber 11,05045,Apartadó,2021-2,44.95,puntos,definitivo,,2021-12-31,icfes-saber11
+saber11-ingles-promedio,Puntaje promedio en Inglés · Saber 11,05045,Apartadó,2022-2,46.76,puntos,definitivo,,2022-12-31,icfes-saber11
+saber11-ingles-promedio,Puntaje promedio en Inglés · Saber 11,05045,Apartadó,2023-2,47.74,puntos,definitivo,,2023-12-31,icfes-saber11
+saber11-ingles-promedio,Puntaje promedio en Inglés · Saber 11,05045,Apartadó,2024-2,48.54,puntos,definitivo,,2024-12-31,icfes-saber11
+saber11-ingles-promedio,Puntaje promedio en Inglés · Saber 11,05045,Apartadó,2025-2,50.31,puntos,definitivo,,2025-12-31,icfes-saber11
+saber11-lectura-critica-promedio,Puntaje promedio en Lectura crítica · Saber 11,05045,Apartadó,2014-2,47.9,puntos,definitivo,,2014-12-31,icfes-saber11
+saber11-lectura-critica-promedio,Puntaje promedio en Lectura crítica · Saber 11,05045,Apartadó,2015-2,48.79,puntos,definitivo,,2015-12-31,icfes-saber11
+saber11-lectura-critica-promedio,Puntaje promedio en Lectura crítica · Saber 11,05045,Apartadó,2016-2,51.2,puntos,definitivo,,2016-12-31,icfes-saber11
+saber11-lectura-critica-promedio,Puntaje promedio en Lectura crítica · Saber 11,05045,Apartadó,2017-2,51.48,puntos,definitivo,,2017-12-31,icfes-saber11
+saber11-lectura-critica-promedio,Puntaje promedio en Lectura crítica · Saber 11,05045,Apartadó,2018-2,49.78,puntos,definitivo,,2018-12-31,icfes-saber11
+saber11-lectura-critica-promedio,Puntaje promedio en Lectura crítica · Saber 11,05045,Apartadó,2019-2,49.72,puntos,definitivo,,2019-12-31,icfes-saber11
+saber11-lectura-critica-promedio,Puntaje promedio en Lectura crítica · Saber 11,05045,Apartadó,2020-2,49.56,puntos,definitivo,,2020-12-31,icfes-saber11
+saber11-lectura-critica-promedio,Puntaje promedio en Lectura crítica · Saber 11,05045,Apartadó,2021-2,49.84,puntos,definitivo,,2021-12-31,icfes-saber11
+saber11-lectura-critica-promedio,Puntaje promedio en Lectura crítica · Saber 11,05045,Apartadó,2022-2,50.98,puntos,definitivo,,2022-12-31,icfes-saber11
+saber11-lectura-critica-promedio,Puntaje promedio en Lectura crítica · Saber 11,05045,Apartadó,2023-2,50.68,puntos,definitivo,,2023-12-31,icfes-saber11
+saber11-lectura-critica-promedio,Puntaje promedio en Lectura crítica · Saber 11,05045,Apartadó,2024-2,51.65,puntos,definitivo,,2024-12-31,icfes-saber11
+saber11-lectura-critica-promedio,Puntaje promedio en Lectura crítica · Saber 11,05045,Apartadó,2025-2,52.71,puntos,definitivo,,2025-12-31,icfes-saber11
+saber11-matematicas-promedio,Puntaje promedio en Matemáticas · Saber 11,05045,Apartadó,2014-2,47.54,puntos,definitivo,,2014-12-31,icfes-saber11
+saber11-matematicas-promedio,Puntaje promedio en Matemáticas · Saber 11,05045,Apartadó,2015-2,48.32,puntos,definitivo,,2015-12-31,icfes-saber11
+saber11-matematicas-promedio,Puntaje promedio en Matemáticas · Saber 11,05045,Apartadó,2016-2,47.7,puntos,definitivo,,2016-12-31,icfes-saber11
+saber11-matematicas-promedio,Puntaje promedio en Matemáticas · Saber 11,05045,Apartadó,2017-2,47.33,puntos,definitivo,,2017-12-31,icfes-saber11
+saber11-matematicas-promedio,Puntaje promedio en Matemáticas · Saber 11,05045,Apartadó,2018-2,45.92,puntos,definitivo,,2018-12-31,icfes-saber11
+saber11-matematicas-promedio,Puntaje promedio en Matemáticas · Saber 11,05045,Apartadó,2019-2,46.4,puntos,definitivo,,2019-12-31,icfes-saber11
+saber11-matematicas-promedio,Puntaje promedio en Matemáticas · Saber 11,05045,Apartadó,2020-2,47.27,puntos,definitivo,,2020-12-31,icfes-saber11
+saber11-matematicas-promedio,Puntaje promedio en Matemáticas · Saber 11,05045,Apartadó,2021-2,45.63,puntos,definitivo,,2021-12-31,icfes-saber11
+saber11-matematicas-promedio,Puntaje promedio en Matemáticas · Saber 11,05045,Apartadó,2022-2,47.15,puntos,definitivo,,2022-12-31,icfes-saber11
+saber11-matematicas-promedio,Puntaje promedio en Matemáticas · Saber 11,05045,Apartadó,2023-2,47.37,puntos,definitivo,,2023-12-31,icfes-saber11
+saber11-matematicas-promedio,Puntaje promedio en Matemáticas · Saber 11,05045,Apartadó,2024-2,47.84,puntos,definitivo,,2024-12-31,icfes-saber11
+saber11-matematicas-promedio,Puntaje promedio en Matemáticas · Saber 11,05045,Apartadó,2025-2,49.43,puntos,definitivo,,2025-12-31,icfes-saber11
+saber11-sociales-ciudadanas-promedio,Puntaje promedio en Sociales y ciudadanas · Saber 11,05045,Apartadó,2014-2,47.78,puntos,definitivo,,2014-12-31,icfes-saber11
+saber11-sociales-ciudadanas-promedio,Puntaje promedio en Sociales y ciudadanas · Saber 11,05045,Apartadó,2015-2,48.29,puntos,definitivo,,2015-12-31,icfes-saber11
+saber11-sociales-ciudadanas-promedio,Puntaje promedio en Sociales y ciudadanas · Saber 11,05045,Apartadó,2016-2,48.54,puntos,definitivo,,2016-12-31,icfes-saber11
+saber11-sociales-ciudadanas-promedio,Puntaje promedio en Sociales y ciudadanas · Saber 11,05045,Apartadó,2017-2,48.44,puntos,definitivo,,2017-12-31,icfes-saber11
+saber11-sociales-ciudadanas-promedio,Puntaje promedio en Sociales y ciudadanas · Saber 11,05045,Apartadó,2018-2,44.89,puntos,definitivo,,2018-12-31,icfes-saber11
+saber11-sociales-ciudadanas-promedio,Puntaje promedio en Sociales y ciudadanas · Saber 11,05045,Apartadó,2019-2,43.22,puntos,definitivo,,2019-12-31,icfes-saber11
+saber11-sociales-ciudadanas-promedio,Puntaje promedio en Sociales y ciudadanas · Saber 11,05045,Apartadó,2020-2,45.49,puntos,definitivo,,2020-12-31,icfes-saber11
+saber11-sociales-ciudadanas-promedio,Puntaje promedio en Sociales y ciudadanas · Saber 11,05045,Apartadó,2021-2,43.45,puntos,definitivo,,2021-12-31,icfes-saber11
+saber11-sociales-ciudadanas-promedio,Puntaje promedio en Sociales y ciudadanas · Saber 11,05045,Apartadó,2022-2,45.42,puntos,definitivo,,2022-12-31,icfes-saber11
+saber11-sociales-ciudadanas-promedio,Puntaje promedio en Sociales y ciudadanas · Saber 11,05045,Apartadó,2023-2,46.15,puntos,definitivo,,2023-12-31,icfes-saber11
+saber11-sociales-ciudadanas-promedio,Puntaje promedio en Sociales y ciudadanas · Saber 11,05045,Apartadó,2024-2,46.43,puntos,definitivo,,2024-12-31,icfes-saber11
+saber11-sociales-ciudadanas-promedio,Puntaje promedio en Sociales y ciudadanas · Saber 11,05045,Apartadó,2025-2,46.31,puntos,definitivo,,2025-12-31,icfes-saber11
+salud-mortalidad-infantil,Mortalidad infantil,05045,Apartadó,2017,11.24,por 1.000 nacidos vivos,definitivo,,2017-12-31,dnp-terridata
+salud-mortalidad-infantil,Mortalidad infantil,05045,Apartadó,2018,10.79,por 1.000 nacidos vivos,definitivo,,2018-12-31,dnp-terridata
+salud-mortalidad-infantil,Mortalidad infantil,05045,Apartadó,2019,12.35,por 1.000 nacidos vivos,definitivo,,2019-12-31,dnp-terridata
+salud-mortalidad-infantil,Mortalidad infantil,05045,Apartadó,2020,9.26,por 1.000 nacidos vivos,definitivo,,2020-12-31,dnp-terridata
+salud-mortalidad-infantil,Mortalidad infantil,05045,Apartadó,2021,7.74,por 1.000 nacidos vivos,definitivo,,2021-12-31,dnp-terridata
+salud-mortalidad-infantil,Mortalidad infantil,05045,Apartadó,2022,7.18,por 1.000 nacidos vivos,definitivo,,2022-12-31,dnp-terridata
+salud-mortalidad-infantil,Mortalidad infantil,05045,Apartadó,2023,8.52,por 1.000 nacidos vivos,definitivo,,2023-12-31,dnp-terridata
+salud-mortalidad-infantil,Mortalidad infantil,05045,Apartadó,2024,11.66,por 1.000 nacidos vivos,preliminar,,2024-12-31,dnp-terridata
+vivienda-cobertura-acueducto-censal,Viviendas con acueducto,05045,Apartadó,2018,92.08,porcentaje,definitivo,,2018-12-31,dnp-terridata
+vivienda-cobertura-alcantarillado-censal,Viviendas con alcantarillado,05045,Apartadó,2018,88.66,porcentaje,definitivo,,2018-12-31,dnp-terridata
+vivienda-cobertura-energia-censal,Viviendas con energía eléctrica,05045,Apartadó,2018,99.38,porcentaje,definitivo,,2018-12-31,dnp-terridata

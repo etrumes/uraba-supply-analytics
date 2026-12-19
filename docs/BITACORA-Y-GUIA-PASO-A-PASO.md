@@ -21,12 +21,12 @@
 | ID | Fecha | Hito | Estado | Evidencia / notas |
 |----|-------|------|--------|-------------------|
 | B-00 | 2026-12-17 | Diseño docs 00–13, opción A, política sintéticos | Completado | Carpeta `uraba-supply-analytics/docs/` |
-| B-01 | | Cuenta Microsoft + trial Fabric habilitado | Pendiente | |
-| B-02 | | Repo GitHub `etrumes/uraba-supply-analytics` publicado | Pendiente | |
-| B-03 | | Workspaces Fabric Dev (Test/Prod opcional) | Pendiente | |
-| B-04 | | Generador sintético v1 + primera carga Bronze | Pendiente | |
-| B-05 | | Primera ingesta datos abiertos (Uraba.org) | Pendiente | |
-| B-06 | | Silver + 8 reglas DQ | Pendiente | |
+| B-01 | 2026-12-19 | Cuenta Microsoft + trial Fabric habilitado | Completado | Trial ~58 días; cuenta SENA |
+| B-02 | 2026-12-19 | Repo GitHub `etrumes/uraba-supply-analytics` publicado | Completado | https://github.com/etrumes/uraba-supply-analytics |
+| B-03 | 2026-12-19 | Workspace Fabric Dev | Completado | `uraba-supply-dev` + lakehouse `lh_uraba_supply` |
+| B-04 | 2026-12-19 | Generador sintético v1 + primera carga Bronze | Completado | Semilla 42; `dt=2025-01-01` en OneLake |
+| B-05 | 2026-12-19 | Primera ingesta datos abiertos | Completado | `data/open_uraba/` → `Files/bronce/datos_abiertos_uraba/` |
+| B-06 | 2026-12-19 | Plata ventas + reglas DQ (parcial) | En curso | `plata_ventas_linea`: Bronce=3060, Plata=2928, Cuarentena=132 |
 | B-07 | | Gold dimensional + consultas SQL validación | Pendiente | |
 | B-08 | | Power BI (2 informes) | Pendiente | |
 | B-09 | | Git integration + deployment pipeline | Pendiente | |
@@ -167,15 +167,17 @@
 
 ## Fase 2 — Silver y calidad
 
-### Paso 10 — Tablas Silver ventas
+### Paso 10 — Tablas Plata ventas
 
 **Acción:**
 
-1. Notebook o Dataflow: Bronze POS → `silver.sales_line`.
-2. Reglas: excluir `status=void`, tipos numéricos, timezone Bogotá.
+1. Notebook `nb_plata_ventas` (repo: `fabric/notebooks/nb_plata_ventas.py`): Bronze `ventas_pos` → `plata_ventas_linea` + `plata_cuarentena_ventas`.
+2. Reglas: excluir `status=void`, tipos numéricos, join maestros tienda/SKU, flags DQ.
 3. Deduplicar `transaction_id` + `line_id`.
 
-**Criterio de listo:** `COUNT` Silver ≤ Bronze válido; sin duplicados PK.
+**Criterio de listo:** `COUNT` Plata + Cuarentena = Bronce; sin duplicados PK en Plata.
+
+**Evidencia (2026-12-19, dt=2025-01-01):** Bronce=3060 \| Plata=2928 \| Cuarentena=132.
 
 ---
 

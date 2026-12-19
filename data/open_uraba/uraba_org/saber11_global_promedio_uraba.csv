@@ -1,0 +1,190 @@
+﻿# Indicador: Puntaje global promedio en Saber 11
+# Definición: Promedio del puntaje global (de 0 a 500) de los estudiantes de todos los colegios del territorio.
+# Fuente: Instituto Colombiano para la Evaluación de la Educación (ICFES) · ICFES · Resultados Saber 11 | Fecha de corte: la de cada fila
+# Origen: https://www.icfes.gov.co/data-icfes/ | Procesado por Uraba.org el 2026-10-14 (carga icfes-saber11-20261014T0133)
+# Licencia de la fuente: Datos públicos del ICFES (DataIcfes): bases anonimizadas que se pueden compartir. Hasta 2022 también están en datos.gov.co (kgxf-xxbe) con licencia CC BY-SA 4.0.
+# Licencia de estos datos: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Cite a Uraba.org y a la fuente.
+# Limitaciones: Solo cuenta a quienes presentaron el examen desde un colegio, no a todos los jóvenes: si en un municipio pocos llegan a grado 11, el promedio no lo muestra. Un promedio no dice por qué un municipio sale alto o bajo. Con menos de 10 estudiantes no se publica.
+# Cita sugerida: Uraba.org (2026), a partir de Instituto Colombiano para la Evaluación de la Educación (ICFES). https://uraba.org/datos/indicadores/saber11-global-promedio
+# Un valor vacío es «sin dato» (ver motivo_sin_dato), nunca cero. Decimales con punto.
+codigo_divipola,territorio,periodo,valor,unidad,estado_dato,motivo_sin_dato,fecha_corte
+05045,Apartadó,2014-2,236.82,puntos,definitivo,,2014-12-31
+05045,Apartadó,2015-2,241.25,puntos,definitivo,,2015-12-31
+05045,Apartadó,2016-2,245.53,puntos,definitivo,,2016-12-31
+05045,Apartadó,2017-2,242.88,puntos,definitivo,,2017-12-31
+05045,Apartadó,2018-2,231.78,puntos,definitivo,,2018-12-31
+05045,Apartadó,2019-2,228.29,puntos,definitivo,,2019-12-31
+05045,Apartadó,2020-2,232.7,puntos,definitivo,,2020-12-31
+05045,Apartadó,2021-2,228.77,puntos,definitivo,,2021-12-31
+05045,Apartadó,2022-2,236.67,puntos,definitivo,,2022-12-31
+05045,Apartadó,2023-2,238.1,puntos,definitivo,,2023-12-31
+05045,Apartadó,2024-2,241.31,puntos,definitivo,,2024-12-31
+05045,Apartadó,2025-2,246.53,puntos,definitivo,,2025-12-31
+05051,Arboletes,2014-2,226.26,puntos,definitivo,,2014-12-31
+05051,Arboletes,2015-2,221.8,puntos,definitivo,,2015-12-31
+05051,Arboletes,2016-2,221.1,puntos,definitivo,,2016-12-31
+05051,Arboletes,2017-2,221.13,puntos,definitivo,,2017-12-31
+05051,Arboletes,2018-2,218.06,puntos,definitivo,,2018-12-31
+05051,Arboletes,2019-2,214.11,puntos,definitivo,,2019-12-31
+05051,Arboletes,2020-2,210.47,puntos,definitivo,,2020-12-31
+05051,Arboletes,2021-2,207.96,puntos,definitivo,,2021-12-31
+05051,Arboletes,2022-2,212.86,puntos,definitivo,,2022-12-31
+05051,Arboletes,2023-2,219.13,puntos,definitivo,,2023-12-31
+05051,Arboletes,2024-2,220.62,puntos,definitivo,,2024-12-31
+05051,Arboletes,2025-2,222.05,puntos,definitivo,,2025-12-31
+05147,Carepa,2014-2,246.12,puntos,definitivo,,2014-12-31
+05147,Carepa,2015-2,240.48,puntos,definitivo,,2015-12-31
+05147,Carepa,2016-2,251.26,puntos,definitivo,,2016-12-31
+05147,Carepa,2017-2,244.9,puntos,definitivo,,2017-12-31
+05147,Carepa,2018-2,232.41,puntos,definitivo,,2018-12-31
+05147,Carepa,2019-2,228.97,puntos,definitivo,,2019-12-31
+05147,Carepa,2020-2,232.85,puntos,definitivo,,2020-12-31
+05147,Carepa,2021-2,231.35,puntos,definitivo,,2021-12-31
+05147,Carepa,2022-2,232.97,puntos,definitivo,,2022-12-31
+05147,Carepa,2023-2,240.41,puntos,definitivo,,2023-12-31
+05147,Carepa,2024-2,238.92,puntos,definitivo,,2024-12-31
+05147,Carepa,2025-2,237.61,puntos,definitivo,,2025-12-31
+05172,Chigorodó,2014-2,234.49,puntos,definitivo,,2014-12-31
+05172,Chigorodó,2015-2,230.36,puntos,definitivo,,2015-12-31
+05172,Chigorodó,2016-2,239.28,puntos,definitivo,,2016-12-31
+05172,Chigorodó,2017-2,237.17,puntos,definitivo,,2017-12-31
+05172,Chigorodó,2018-2,228.61,puntos,definitivo,,2018-12-31
+05172,Chigorodó,2019-2,222.03,puntos,definitivo,,2019-12-31
+05172,Chigorodó,2020-2,230.4,puntos,definitivo,,2020-12-31
+05172,Chigorodó,2021-2,224.0,puntos,definitivo,,2021-12-31
+05172,Chigorodó,2022-2,228.26,puntos,definitivo,,2022-12-31
+05172,Chigorodó,2023-2,231.62,puntos,definitivo,,2023-12-31
+05172,Chigorodó,2024-2,238.37,puntos,definitivo,,2024-12-31
+05172,Chigorodó,2025-2,232.09,puntos,definitivo,,2025-12-31
+05475,Murindó,2014-2,,puntos,no_aplica,muestra_insuficiente,2014-12-31
+05475,Murindó,2015-2,214.25,puntos,definitivo,,2015-12-31
+05475,Murindó,2016-2,211.88,puntos,definitivo,,2016-12-31
+05475,Murindó,2017-2,195.19,puntos,definitivo,,2017-12-31
+05475,Murindó,2018-2,217.6,puntos,definitivo,,2018-12-31
+05475,Murindó,2019-2,185.0,puntos,definitivo,,2019-12-31
+05475,Murindó,2020-2,200.71,puntos,definitivo,,2020-12-31
+05475,Murindó,2021-2,180.48,puntos,definitivo,,2021-12-31
+05475,Murindó,2022-2,,puntos,no_aplica,muestra_insuficiente,2022-12-31
+05475,Murindó,2023-2,181.27,puntos,definitivo,,2023-12-31
+05475,Murindó,2024-2,173.58,puntos,definitivo,,2024-12-31
+05475,Murindó,2025-2,177.81,puntos,definitivo,,2025-12-31
+05480,Mutatá,2014-2,226.51,puntos,definitivo,,2014-12-31
+05480,Mutatá,2015-2,222.33,puntos,definitivo,,2015-12-31
+05480,Mutatá,2016-2,224.36,puntos,definitivo,,2016-12-31
+05480,Mutatá,2017-2,220.1,puntos,definitivo,,2017-12-31
+05480,Mutatá,2018-2,213.73,puntos,definitivo,,2018-12-31
+05480,Mutatá,2019-2,210.91,puntos,definitivo,,2019-12-31
+05480,Mutatá,2020-2,211.41,puntos,definitivo,,2020-12-31
+05480,Mutatá,2021-2,207.26,puntos,definitivo,,2021-12-31
+05480,Mutatá,2022-2,212.31,puntos,definitivo,,2022-12-31
+05480,Mutatá,2023-2,225.78,puntos,definitivo,,2023-12-31
+05480,Mutatá,2024-2,214.56,puntos,definitivo,,2024-12-31
+05480,Mutatá,2025-2,213.84,puntos,definitivo,,2025-12-31
+05490,Necoclí,2014-2,225.77,puntos,definitivo,,2014-12-31
+05490,Necoclí,2015-2,215.85,puntos,definitivo,,2015-12-31
+05490,Necoclí,2016-2,219.51,puntos,definitivo,,2016-12-31
+05490,Necoclí,2017-2,218.84,puntos,definitivo,,2017-12-31
+05490,Necoclí,2018-2,212.54,puntos,definitivo,,2018-12-31
+05490,Necoclí,2019-2,200.63,puntos,definitivo,,2019-12-31
+05490,Necoclí,2020-2,207.2,puntos,definitivo,,2020-12-31
+05490,Necoclí,2021-2,203.85,puntos,definitivo,,2021-12-31
+05490,Necoclí,2022-2,209.06,puntos,definitivo,,2022-12-31
+05490,Necoclí,2023-2,206.24,puntos,definitivo,,2023-12-31
+05490,Necoclí,2024-2,206.65,puntos,definitivo,,2024-12-31
+05490,Necoclí,2025-2,209.56,puntos,definitivo,,2025-12-31
+05659,San Juan de Urabá,2014-2,224.43,puntos,definitivo,,2014-12-31
+05659,San Juan de Urabá,2015-2,214.93,puntos,definitivo,,2015-12-31
+05659,San Juan de Urabá,2016-2,224.86,puntos,definitivo,,2016-12-31
+05659,San Juan de Urabá,2017-2,222.09,puntos,definitivo,,2017-12-31
+05659,San Juan de Urabá,2018-2,216.18,puntos,definitivo,,2018-12-31
+05659,San Juan de Urabá,2019-2,215.9,puntos,definitivo,,2019-12-31
+05659,San Juan de Urabá,2020-2,213.84,puntos,definitivo,,2020-12-31
+05659,San Juan de Urabá,2021-2,213.0,puntos,definitivo,,2021-12-31
+05659,San Juan de Urabá,2022-2,209.71,puntos,definitivo,,2022-12-31
+05659,San Juan de Urabá,2023-2,210.68,puntos,definitivo,,2023-12-31
+05659,San Juan de Urabá,2024-2,210.73,puntos,definitivo,,2024-12-31
+05659,San Juan de Urabá,2025-2,211.03,puntos,definitivo,,2025-12-31
+05665,San Pedro de Urabá,2014-2,223.14,puntos,definitivo,,2014-12-31
+05665,San Pedro de Urabá,2015-2,225.85,puntos,definitivo,,2015-12-31
+05665,San Pedro de Urabá,2016-2,231.14,puntos,definitivo,,2016-12-31
+05665,San Pedro de Urabá,2017-2,229.18,puntos,definitivo,,2017-12-31
+05665,San Pedro de Urabá,2018-2,221.32,puntos,definitivo,,2018-12-31
+05665,San Pedro de Urabá,2019-2,215.52,puntos,definitivo,,2019-12-31
+05665,San Pedro de Urabá,2020-2,215.15,puntos,definitivo,,2020-12-31
+05665,San Pedro de Urabá,2021-2,214.05,puntos,definitivo,,2021-12-31
+05665,San Pedro de Urabá,2022-2,224.05,puntos,definitivo,,2022-12-31
+05665,San Pedro de Urabá,2023-2,223.01,puntos,definitivo,,2023-12-31
+05665,San Pedro de Urabá,2024-2,221.81,puntos,definitivo,,2024-12-31
+05665,San Pedro de Urabá,2025-2,216.8,puntos,definitivo,,2025-12-31
+05837,Turbo,2014-2,222.48,puntos,definitivo,,2014-12-31
+05837,Turbo,2015-2,222.13,puntos,definitivo,,2015-12-31
+05837,Turbo,2016-2,226.89,puntos,definitivo,,2016-12-31
+05837,Turbo,2017-2,222.29,puntos,definitivo,,2017-12-31
+05837,Turbo,2018-2,214.39,puntos,definitivo,,2018-12-31
+05837,Turbo,2019-2,206.86,puntos,definitivo,,2019-12-31
+05837,Turbo,2020-2,210.26,puntos,definitivo,,2020-12-31
+05837,Turbo,2021-2,208.0,puntos,definitivo,,2021-12-31
+05837,Turbo,2022-2,214.29,puntos,definitivo,,2022-12-31
+05837,Turbo,2023-2,218.62,puntos,definitivo,,2023-12-31
+05837,Turbo,2024-2,219.05,puntos,definitivo,,2024-12-31
+05837,Turbo,2025-2,219.14,puntos,definitivo,,2025-12-31
+05873,Vigía del Fuerte,2014-2,204.41,puntos,definitivo,,2014-12-31
+05873,Vigía del Fuerte,2015-2,208.64,puntos,definitivo,,2015-12-31
+05873,Vigía del Fuerte,2016-2,209.65,puntos,definitivo,,2016-12-31
+05873,Vigía del Fuerte,2017-2,195.29,puntos,definitivo,,2017-12-31
+05873,Vigía del Fuerte,2018-2,188.98,puntos,definitivo,,2018-12-31
+05873,Vigía del Fuerte,2019-2,190.21,puntos,definitivo,,2019-12-31
+05873,Vigía del Fuerte,2020-2,192.08,puntos,definitivo,,2020-12-31
+05873,Vigía del Fuerte,2021-2,185.86,puntos,definitivo,,2021-12-31
+05873,Vigía del Fuerte,2022-2,190.54,puntos,definitivo,,2022-12-31
+05873,Vigía del Fuerte,2023-2,196.05,puntos,definitivo,,2023-12-31
+05873,Vigía del Fuerte,2024-2,187.51,puntos,definitivo,,2024-12-31
+05873,Vigía del Fuerte,2025-2,190.23,puntos,definitivo,,2025-12-31
+ANTIOQUIA,Antioquia,2014-2,249.13,puntos,definitivo,,2014-12-31
+ANTIOQUIA,Antioquia,2015-2,247.7,puntos,definitivo,,2015-12-31
+ANTIOQUIA,Antioquia,2016-2,256.66,puntos,definitivo,,2016-12-31
+ANTIOQUIA,Antioquia,2017-2,252.31,puntos,definitivo,,2017-12-31
+ANTIOQUIA,Antioquia,2018-2,246.97,puntos,definitivo,,2018-12-31
+ANTIOQUIA,Antioquia,2019-2,241.83,puntos,definitivo,,2019-12-31
+ANTIOQUIA,Antioquia,2020-2,243.86,puntos,definitivo,,2020-12-31
+ANTIOQUIA,Antioquia,2021-2,243.88,puntos,definitivo,,2021-12-31
+ANTIOQUIA,Antioquia,2022-2,245.73,puntos,definitivo,,2022-12-31
+ANTIOQUIA,Antioquia,2023-2,248.33,puntos,definitivo,,2023-12-31
+ANTIOQUIA,Antioquia,2024-2,249.71,puntos,definitivo,,2024-12-31
+ANTIOQUIA,Antioquia,2025-2,250.04,puntos,definitivo,,2025-12-31
+ANTIOQUIA_RESTO,Antioquia sin Urabá,2014-2,250.75,puntos,definitivo,,2014-12-31
+ANTIOQUIA_RESTO,Antioquia sin Urabá,2015-2,249.31,puntos,definitivo,,2015-12-31
+ANTIOQUIA_RESTO,Antioquia sin Urabá,2016-2,258.84,puntos,definitivo,,2016-12-31
+ANTIOQUIA_RESTO,Antioquia sin Urabá,2017-2,254.48,puntos,definitivo,,2017-12-31
+ANTIOQUIA_RESTO,Antioquia sin Urabá,2018-2,249.49,puntos,definitivo,,2018-12-31
+ANTIOQUIA_RESTO,Antioquia sin Urabá,2019-2,244.45,puntos,definitivo,,2019-12-31
+ANTIOQUIA_RESTO,Antioquia sin Urabá,2020-2,246.32,puntos,definitivo,,2020-12-31
+ANTIOQUIA_RESTO,Antioquia sin Urabá,2021-2,246.81,puntos,definitivo,,2021-12-31
+ANTIOQUIA_RESTO,Antioquia sin Urabá,2022-2,248.32,puntos,definitivo,,2022-12-31
+ANTIOQUIA_RESTO,Antioquia sin Urabá,2023-2,251.13,puntos,definitivo,,2023-12-31
+ANTIOQUIA_RESTO,Antioquia sin Urabá,2024-2,252.62,puntos,definitivo,,2024-12-31
+ANTIOQUIA_RESTO,Antioquia sin Urabá,2025-2,252.9,puntos,definitivo,,2025-12-31
+COLOMBIA,Colombia,2014-2,250.01,puntos,definitivo,,2014-12-31
+COLOMBIA,Colombia,2015-2,249.85,puntos,definitivo,,2015-12-31
+COLOMBIA,Colombia,2016-2,258.18,puntos,definitivo,,2016-12-31
+COLOMBIA,Colombia,2017-2,255.15,puntos,definitivo,,2017-12-31
+COLOMBIA,Colombia,2018-2,250.62,puntos,definitivo,,2018-12-31
+COLOMBIA,Colombia,2019-2,245.94,puntos,definitivo,,2019-12-31
+COLOMBIA,Colombia,2020-2,248.15,puntos,definitivo,,2020-12-31
+COLOMBIA,Colombia,2021-2,245.85,puntos,definitivo,,2021-12-31
+COLOMBIA,Colombia,2022-2,249.92,puntos,definitivo,,2022-12-31
+COLOMBIA,Colombia,2023-2,252.21,puntos,definitivo,,2023-12-31
+COLOMBIA,Colombia,2024-2,254.18,puntos,definitivo,,2024-12-31
+COLOMBIA,Colombia,2025-2,255.76,puntos,definitivo,,2025-12-31
+REGION,Urabá,2014-2,229.52,puntos,definitivo,,2014-12-31
+REGION,Urabá,2015-2,228.14,puntos,definitivo,,2015-12-31
+REGION,Urabá,2016-2,233.05,puntos,definitivo,,2016-12-31
+REGION,Urabá,2017-2,230.18,puntos,definitivo,,2017-12-31
+REGION,Urabá,2018-2,221.78,puntos,definitivo,,2018-12-31
+REGION,Urabá,2019-2,216.2,puntos,definitivo,,2019-12-31
+REGION,Urabá,2020-2,219.77,puntos,definitivo,,2020-12-31
+REGION,Urabá,2021-2,216.37,puntos,definitivo,,2021-12-31
+REGION,Urabá,2022-2,222.07,puntos,definitivo,,2022-12-31
+REGION,Urabá,2023-2,224.57,puntos,definitivo,,2023-12-31
+REGION,Urabá,2024-2,226.05,puntos,definitivo,,2024-12-31
+REGION,Urabá,2025-2,226.25,puntos,definitivo,,2025-12-31

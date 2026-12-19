@@ -10,11 +10,12 @@ Por limitaciones de acceso a datos comerciales confidenciales, la **capa operaci
 
 | Fase | Estado |
 |------|--------|
-| Descubrimiento y diseño | En curso |
-| Workspace Fabric + Lakehouse (dev) | En curso |
-| Generador sintéticos v1 | Disponible en `data/synthetic/` |
-| Implementación pipelines Silver/Gold | Pendiente |
-| Power BI / producción analítica | Pendiente |
+| Descubrimiento y diseño | Documentado en `docs/00`–`13` |
+| Workspace Fabric + Lakehouse (dev) | `uraba-supply-dev` / `lh_uraba_supply` |
+| Generador sintéticos v1 | `data/synthetic/` (salida local ignorada por Git) |
+| Bronze OneLake (muestra + abiertos) | Cargado en Fabric; copia abiertos en `data/open_uraba/` |
+| Plata ventas (notebook) | Validado — ver [fabric/README.md](fabric/README.md) |
+| Plata inventario / OC + Oro + PBI | Pendiente |
 
 ## Documentación
 

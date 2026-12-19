@@ -1,0 +1,640 @@
+﻿# Indicador: Población total
+# Definición: Cuántas personas viven en el territorio a mitad de año, según la estimación oficial del DANE.
+# Fuente: Departamento Administrativo Nacional de Estadística (DANE) · DANE · Proyecciones y retroproyecciones de población municipal (Censo 2018) | Fecha de corte: la de cada fila
+# Origen: https://www.dane.gov.co/index.php/estadisticas-por-tema/demografia-y-poblacion/proyecciones-de-poblacion | Procesado por Uraba.org el 2026-10-15 (carga dane-proyecciones-poblacion-20261015T0014)
+# Licencia de la fuente: Términos y condiciones del portal del DANE: se autoriza el uso, la transformación y el análisis citando «Fuente: Departamento Administrativo Nacional de Estadística: www.dane.gov.co».
+# Licencia de estos datos: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Cite a Uraba.org y a la fuente.
+# Limitaciones: Es una estimación del DANE, no un conteo: sale de un modelo que parte del Censo 2018 y sigue nacimientos, defunciones y migraciones. Desde 2019 son proyecciones, que el DANE revisa cuando actualiza la serie (la última vez, en julio de 2025) y pueden cambiar. No dice cuánta gente pasa por el municipio (población flotante, trabajadores de temporada).
+# Cita sugerida: Uraba.org (2026), a partir de Departamento Administrativo Nacional de Estadística (DANE). https://uraba.org/datos/indicadores/poblacion-total
+# Un valor vacío es «sin dato» (ver motivo_sin_dato), nunca cero. Decimales con punto.
+codigo_divipola,territorio,periodo,valor,unidad,estado_dato,motivo_sin_dato,fecha_corte
+05045,Apartadó,1985,46058,personas,definitivo,,1985-06-30
+05045,Apartadó,1986,48376,personas,definitivo,,1986-06-30
+05045,Apartadó,1987,50724,personas,definitivo,,1987-06-30
+05045,Apartadó,1988,53049,personas,definitivo,,1988-06-30
+05045,Apartadó,1989,55402,personas,definitivo,,1989-06-30
+05045,Apartadó,1990,57719,personas,definitivo,,1990-06-30
+05045,Apartadó,1991,60017,personas,definitivo,,1991-06-30
+05045,Apartadó,1992,62298,personas,definitivo,,1992-06-30
+05045,Apartadó,1993,64625,personas,definitivo,,1993-06-30
+05045,Apartadó,1994,66872,personas,definitivo,,1994-06-30
+05045,Apartadó,1995,69149,personas,definitivo,,1995-06-30
+05045,Apartadó,1996,71480,personas,definitivo,,1996-06-30
+05045,Apartadó,1997,73747,personas,definitivo,,1997-06-30
+05045,Apartadó,1998,76108,personas,definitivo,,1998-06-30
+05045,Apartadó,1999,78396,personas,definitivo,,1999-06-30
+05045,Apartadó,2000,80693,personas,definitivo,,2000-06-30
+05045,Apartadó,2001,82962,personas,definitivo,,2001-06-30
+05045,Apartadó,2002,85163,personas,definitivo,,2002-06-30
+05045,Apartadó,2003,87353,personas,definitivo,,2003-06-30
+05045,Apartadó,2004,89523,personas,definitivo,,2004-06-30
+05045,Apartadó,2005,91677,personas,definitivo,,2005-06-30
+05045,Apartadó,2006,93851,personas,definitivo,,2006-06-30
+05045,Apartadó,2007,95990,personas,definitivo,,2007-06-30
+05045,Apartadó,2008,98124,personas,definitivo,,2008-06-30
+05045,Apartadó,2009,100282,personas,definitivo,,2009-06-30
+05045,Apartadó,2010,102469,personas,definitivo,,2010-06-30
+05045,Apartadó,2011,104703,personas,definitivo,,2011-06-30
+05045,Apartadó,2012,106833,personas,definitivo,,2012-06-30
+05045,Apartadó,2013,108910,personas,definitivo,,2013-06-30
+05045,Apartadó,2014,111088,personas,definitivo,,2014-06-30
+05045,Apartadó,2015,113243,personas,definitivo,,2015-06-30
+05045,Apartadó,2016,115555,personas,definitivo,,2016-06-30
+05045,Apartadó,2017,118064,personas,definitivo,,2017-06-30
+05045,Apartadó,2018,121014,personas,definitivo,,2018-06-30
+05045,Apartadó,2019,121255,personas,definitivo,,2019-06-30
+05045,Apartadó,2020,121664,personas,definitivo,,2020-06-30
+05045,Apartadó,2021,122772,personas,definitivo,,2021-06-30
+05045,Apartadó,2022,123578,personas,definitivo,,2022-06-30
+05045,Apartadó,2023,124339,personas,definitivo,,2023-06-30
+05045,Apartadó,2024,124423,personas,definitivo,,2024-06-30
+05045,Apartadó,2025,125203,personas,definitivo,,2025-06-30
+05045,Apartadó,2026,125881,personas,definitivo,,2026-06-30
+05051,Arboletes,1985,39768,personas,definitivo,,1985-06-30
+05051,Arboletes,1986,29622,personas,definitivo,,1986-06-30
+05051,Arboletes,1987,29622,personas,definitivo,,1987-06-30
+05051,Arboletes,1988,29715,personas,definitivo,,1988-06-30
+05051,Arboletes,1989,29683,personas,definitivo,,1989-06-30
+05051,Arboletes,1990,29676,personas,definitivo,,1990-06-30
+05051,Arboletes,1991,29637,personas,definitivo,,1991-06-30
+05051,Arboletes,1992,29599,personas,definitivo,,1992-06-30
+05051,Arboletes,1993,29564,personas,definitivo,,1993-06-30
+05051,Arboletes,1994,29508,personas,definitivo,,1994-06-30
+05051,Arboletes,1995,29465,personas,definitivo,,1995-06-30
+05051,Arboletes,1996,29434,personas,definitivo,,1996-06-30
+05051,Arboletes,1997,29464,personas,definitivo,,1997-06-30
+05051,Arboletes,1998,29472,personas,definitivo,,1998-06-30
+05051,Arboletes,1999,29466,personas,definitivo,,1999-06-30
+05051,Arboletes,2000,29449,personas,definitivo,,2000-06-30
+05051,Arboletes,2001,29415,personas,definitivo,,2001-06-30
+05051,Arboletes,2002,29358,personas,definitivo,,2002-06-30
+05051,Arboletes,2003,29365,personas,definitivo,,2003-06-30
+05051,Arboletes,2004,29292,personas,definitivo,,2004-06-30
+05051,Arboletes,2005,29229,personas,definitivo,,2005-06-30
+05051,Arboletes,2006,29189,personas,definitivo,,2006-06-30
+05051,Arboletes,2007,29128,personas,definitivo,,2007-06-30
+05051,Arboletes,2008,29070,personas,definitivo,,2008-06-30
+05051,Arboletes,2009,29075,personas,definitivo,,2009-06-30
+05051,Arboletes,2010,29052,personas,definitivo,,2010-06-30
+05051,Arboletes,2011,29059,personas,definitivo,,2011-06-30
+05051,Arboletes,2012,29049,personas,definitivo,,2012-06-30
+05051,Arboletes,2013,28949,personas,definitivo,,2013-06-30
+05051,Arboletes,2014,28913,personas,definitivo,,2014-06-30
+05051,Arboletes,2015,28917,personas,definitivo,,2015-06-30
+05051,Arboletes,2016,28981,personas,definitivo,,2016-06-30
+05051,Arboletes,2017,29045,personas,definitivo,,2017-06-30
+05051,Arboletes,2018,29307,personas,definitivo,,2018-06-30
+05051,Arboletes,2019,29738,personas,definitivo,,2019-06-30
+05051,Arboletes,2020,30210,personas,definitivo,,2020-06-30
+05051,Arboletes,2021,30559,personas,definitivo,,2021-06-30
+05051,Arboletes,2022,30853,personas,definitivo,,2022-06-30
+05051,Arboletes,2023,31150,personas,definitivo,,2023-06-30
+05051,Arboletes,2024,31449,personas,definitivo,,2024-06-30
+05051,Arboletes,2025,31707,personas,definitivo,,2025-06-30
+05051,Arboletes,2026,31950,personas,definitivo,,2026-06-30
+05147,Carepa,1985,13523,personas,definitivo,,1985-06-30
+05147,Carepa,1986,14596,personas,definitivo,,1986-06-30
+05147,Carepa,1987,15681,personas,definitivo,,1987-06-30
+05147,Carepa,1988,16744,personas,definitivo,,1988-06-30
+05147,Carepa,1989,17830,personas,definitivo,,1989-06-30
+05147,Carepa,1990,18859,personas,definitivo,,1990-06-30
+05147,Carepa,1991,19902,personas,definitivo,,1991-06-30
+05147,Carepa,1992,20944,personas,definitivo,,1992-06-30
+05147,Carepa,1993,21996,personas,definitivo,,1993-06-30
+05147,Carepa,1994,23029,personas,definitivo,,1994-06-30
+05147,Carepa,1995,24082,personas,definitivo,,1995-06-30
+05147,Carepa,1996,25129,personas,definitivo,,1996-06-30
+05147,Carepa,1997,26193,personas,definitivo,,1997-06-30
+05147,Carepa,1998,27247,personas,definitivo,,1998-06-30
+05147,Carepa,1999,28296,personas,definitivo,,1999-06-30
+05147,Carepa,2000,29363,personas,definitivo,,2000-06-30
+05147,Carepa,2001,30400,personas,definitivo,,2001-06-30
+05147,Carepa,2002,31416,personas,definitivo,,2002-06-30
+05147,Carepa,2003,32417,personas,definitivo,,2003-06-30
+05147,Carepa,2004,33413,personas,definitivo,,2004-06-30
+05147,Carepa,2005,34439,personas,definitivo,,2005-06-30
+05147,Carepa,2006,35430,personas,definitivo,,2006-06-30
+05147,Carepa,2007,36425,personas,definitivo,,2007-06-30
+05147,Carepa,2008,37438,personas,definitivo,,2008-06-30
+05147,Carepa,2009,38430,personas,definitivo,,2009-06-30
+05147,Carepa,2010,39427,personas,definitivo,,2010-06-30
+05147,Carepa,2011,40473,personas,definitivo,,2011-06-30
+05147,Carepa,2012,41450,personas,definitivo,,2012-06-30
+05147,Carepa,2013,42441,personas,definitivo,,2013-06-30
+05147,Carepa,2014,43369,personas,definitivo,,2014-06-30
+05147,Carepa,2015,44404,personas,definitivo,,2015-06-30
+05147,Carepa,2016,45489,personas,definitivo,,2016-06-30
+05147,Carepa,2017,46629,personas,definitivo,,2017-06-30
+05147,Carepa,2018,47923,personas,definitivo,,2018-06-30
+05147,Carepa,2019,48374,personas,definitivo,,2019-06-30
+05147,Carepa,2020,48862,personas,definitivo,,2020-06-30
+05147,Carepa,2021,49435,personas,definitivo,,2021-06-30
+05147,Carepa,2022,49891,personas,definitivo,,2022-06-30
+05147,Carepa,2023,50303,personas,definitivo,,2023-06-30
+05147,Carepa,2024,50543,personas,definitivo,,2024-06-30
+05147,Carepa,2025,50952,personas,definitivo,,2025-06-30
+05147,Carepa,2026,51298,personas,definitivo,,2026-06-30
+05172,Chigorodó,1985,23420,personas,definitivo,,1985-06-30
+05172,Chigorodó,1986,24480,personas,definitivo,,1986-06-30
+05172,Chigorodó,1987,25526,personas,definitivo,,1987-06-30
+05172,Chigorodó,1988,26594,personas,definitivo,,1988-06-30
+05172,Chigorodó,1989,27679,personas,definitivo,,1989-06-30
+05172,Chigorodó,1990,28720,personas,definitivo,,1990-06-30
+05172,Chigorodó,1991,29777,personas,definitivo,,1991-06-30
+05172,Chigorodó,1992,30819,personas,definitivo,,1992-06-30
+05172,Chigorodó,1993,31855,personas,definitivo,,1993-06-30
+05172,Chigorodó,1994,32872,personas,definitivo,,1994-06-30
+05172,Chigorodó,1995,33912,personas,definitivo,,1995-06-30
+05172,Chigorodó,1996,34966,personas,definitivo,,1996-06-30
+05172,Chigorodó,1997,35994,personas,definitivo,,1997-06-30
+05172,Chigorodó,1998,37043,personas,definitivo,,1998-06-30
+05172,Chigorodó,1999,38111,personas,definitivo,,1999-06-30
+05172,Chigorodó,2000,39147,personas,definitivo,,2000-06-30
+05172,Chigorodó,2001,40168,personas,definitivo,,2001-06-30
+05172,Chigorodó,2002,41158,personas,definitivo,,2002-06-30
+05172,Chigorodó,2003,42140,personas,definitivo,,2003-06-30
+05172,Chigorodó,2004,43138,personas,definitivo,,2004-06-30
+05172,Chigorodó,2005,44126,personas,definitivo,,2005-06-30
+05172,Chigorodó,2006,45106,personas,definitivo,,2006-06-30
+05172,Chigorodó,2007,46062,personas,definitivo,,2007-06-30
+05172,Chigorodó,2008,47048,personas,definitivo,,2008-06-30
+05172,Chigorodó,2009,48017,personas,definitivo,,2009-06-30
+05172,Chigorodó,2010,49013,personas,definitivo,,2010-06-30
+05172,Chigorodó,2011,49975,personas,definitivo,,2011-06-30
+05172,Chigorodó,2012,50949,personas,definitivo,,2012-06-30
+05172,Chigorodó,2013,51934,personas,definitivo,,2013-06-30
+05172,Chigorodó,2014,52877,personas,definitivo,,2014-06-30
+05172,Chigorodó,2015,53865,personas,definitivo,,2015-06-30
+05172,Chigorodó,2016,54908,personas,definitivo,,2016-06-30
+05172,Chigorodó,2017,56044,personas,definitivo,,2017-06-30
+05172,Chigorodó,2018,57380,personas,definitivo,,2018-06-30
+05172,Chigorodó,2019,57144,personas,definitivo,,2019-06-30
+05172,Chigorodó,2020,56976,personas,definitivo,,2020-06-30
+05172,Chigorodó,2021,57121,personas,definitivo,,2021-06-30
+05172,Chigorodó,2022,57122,personas,definitivo,,2022-06-30
+05172,Chigorodó,2023,57067,personas,definitivo,,2023-06-30
+05172,Chigorodó,2024,56758,personas,definitivo,,2024-06-30
+05172,Chigorodó,2025,56738,personas,definitivo,,2025-06-30
+05172,Chigorodó,2026,56664,personas,definitivo,,2026-06-30
+05475,Murindó,1985,1588,personas,definitivo,,1985-06-30
+05475,Murindó,1986,1671,personas,definitivo,,1986-06-30
+05475,Murindó,1987,1769,personas,definitivo,,1987-06-30
+05475,Murindó,1988,1886,personas,definitivo,,1988-06-30
+05475,Murindó,1989,1977,personas,definitivo,,1989-06-30
+05475,Murindó,1990,2107,personas,definitivo,,1990-06-30
+05475,Murindó,1991,2205,personas,definitivo,,1991-06-30
+05475,Murindó,1992,2304,personas,definitivo,,1992-06-30
+05475,Murindó,1993,2447,personas,definitivo,,1993-06-30
+05475,Murindó,1994,2502,personas,definitivo,,1994-06-30
+05475,Murindó,1995,2615,personas,definitivo,,1995-06-30
+05475,Murindó,1996,2740,personas,definitivo,,1996-06-30
+05475,Murindó,1997,2855,personas,definitivo,,1997-06-30
+05475,Murindó,1998,2921,personas,definitivo,,1998-06-30
+05475,Murindó,1999,3023,personas,definitivo,,1999-06-30
+05475,Murindó,2000,3123,personas,definitivo,,2000-06-30
+05475,Murindó,2001,3202,personas,definitivo,,2001-06-30
+05475,Murindó,2002,3350,personas,definitivo,,2002-06-30
+05475,Murindó,2003,3420,personas,definitivo,,2003-06-30
+05475,Murindó,2004,3514,personas,definitivo,,2004-06-30
+05475,Murindó,2005,3611,personas,definitivo,,2005-06-30
+05475,Murindó,2006,3692,personas,definitivo,,2006-06-30
+05475,Murindó,2007,3786,personas,definitivo,,2007-06-30
+05475,Murindó,2008,3896,personas,definitivo,,2008-06-30
+05475,Murindó,2009,4004,personas,definitivo,,2009-06-30
+05475,Murindó,2010,4086,personas,definitivo,,2010-06-30
+05475,Murindó,2011,4180,personas,definitivo,,2011-06-30
+05475,Murindó,2012,4293,personas,definitivo,,2012-06-30
+05475,Murindó,2013,4391,personas,definitivo,,2013-06-30
+05475,Murindó,2014,4480,personas,definitivo,,2014-06-30
+05475,Murindó,2015,4589,personas,definitivo,,2015-06-30
+05475,Murindó,2016,4696,personas,definitivo,,2016-06-30
+05475,Murindó,2017,4808,personas,definitivo,,2017-06-30
+05475,Murindó,2018,4902,personas,definitivo,,2018-06-30
+05475,Murindó,2019,5080,personas,definitivo,,2019-06-30
+05475,Murindó,2020,5268,personas,definitivo,,2020-06-30
+05475,Murindó,2021,5397,personas,definitivo,,2021-06-30
+05475,Murindó,2022,5508,personas,definitivo,,2022-06-30
+05475,Murindó,2023,5636,personas,definitivo,,2023-06-30
+05475,Murindó,2024,5769,personas,definitivo,,2024-06-30
+05475,Murindó,2025,5896,personas,definitivo,,2025-06-30
+05475,Murindó,2026,6023,personas,definitivo,,2026-06-30
+05480,Mutatá,1985,9436,personas,definitivo,,1985-06-30
+05480,Mutatá,1986,9606,personas,definitivo,,1986-06-30
+05480,Mutatá,1987,9787,personas,definitivo,,1987-06-30
+05480,Mutatá,1988,9923,personas,definitivo,,1988-06-30
+05480,Mutatá,1989,10070,personas,definitivo,,1989-06-30
+05480,Mutatá,1990,10203,personas,definitivo,,1990-06-30
+05480,Mutatá,1991,10325,personas,definitivo,,1991-06-30
+05480,Mutatá,1992,10449,personas,definitivo,,1992-06-30
+05480,Mutatá,1993,10567,personas,definitivo,,1993-06-30
+05480,Mutatá,1994,10723,personas,definitivo,,1994-06-30
+05480,Mutatá,1995,10846,personas,definitivo,,1995-06-30
+05480,Mutatá,1996,10977,personas,definitivo,,1996-06-30
+05480,Mutatá,1997,11138,personas,definitivo,,1997-06-30
+05480,Mutatá,1998,11273,personas,definitivo,,1998-06-30
+05480,Mutatá,1999,11406,personas,definitivo,,1999-06-30
+05480,Mutatá,2000,11540,personas,definitivo,,2000-06-30
+05480,Mutatá,2001,11667,personas,definitivo,,2001-06-30
+05480,Mutatá,2002,11795,personas,definitivo,,2002-06-30
+05480,Mutatá,2003,11927,personas,definitivo,,2003-06-30
+05480,Mutatá,2004,12062,personas,definitivo,,2004-06-30
+05480,Mutatá,2005,12175,personas,definitivo,,2005-06-30
+05480,Mutatá,2006,12305,personas,definitivo,,2006-06-30
+05480,Mutatá,2007,12415,personas,definitivo,,2007-06-30
+05480,Mutatá,2008,12548,personas,definitivo,,2008-06-30
+05480,Mutatá,2009,12680,personas,definitivo,,2009-06-30
+05480,Mutatá,2010,12825,personas,definitivo,,2010-06-30
+05480,Mutatá,2011,12940,personas,definitivo,,2011-06-30
+05480,Mutatá,2012,13090,personas,definitivo,,2012-06-30
+05480,Mutatá,2013,13231,personas,definitivo,,2013-06-30
+05480,Mutatá,2014,13385,personas,definitivo,,2014-06-30
+05480,Mutatá,2015,13512,personas,definitivo,,2015-06-30
+05480,Mutatá,2016,13625,personas,definitivo,,2016-06-30
+05480,Mutatá,2017,13778,personas,definitivo,,2017-06-30
+05480,Mutatá,2018,13991,personas,definitivo,,2018-06-30
+05480,Mutatá,2019,14048,personas,definitivo,,2019-06-30
+05480,Mutatá,2020,14093,personas,definitivo,,2020-06-30
+05480,Mutatá,2021,14054,personas,definitivo,,2021-06-30
+05480,Mutatá,2022,13960,personas,definitivo,,2022-06-30
+05480,Mutatá,2023,13895,personas,definitivo,,2023-06-30
+05480,Mutatá,2024,13872,personas,definitivo,,2024-06-30
+05480,Mutatá,2025,13821,personas,definitivo,,2025-06-30
+05480,Mutatá,2026,13717,personas,definitivo,,2026-06-30
+05490,Necoclí,1985,27554,personas,definitivo,,1985-06-30
+05490,Necoclí,1986,28136,personas,definitivo,,1986-06-30
+05490,Necoclí,1987,28673,personas,definitivo,,1987-06-30
+05490,Necoclí,1988,29150,personas,definitivo,,1988-06-30
+05490,Necoclí,1989,29621,personas,definitivo,,1989-06-30
+05490,Necoclí,1990,30076,personas,definitivo,,1990-06-30
+05490,Necoclí,1991,30528,personas,definitivo,,1991-06-30
+05490,Necoclí,1992,30961,personas,definitivo,,1992-06-30
+05490,Necoclí,1993,31379,personas,definitivo,,1993-06-30
+05490,Necoclí,1994,31787,personas,definitivo,,1994-06-30
+05490,Necoclí,1995,32219,personas,definitivo,,1995-06-30
+05490,Necoclí,1996,32627,personas,definitivo,,1996-06-30
+05490,Necoclí,1997,33147,personas,definitivo,,1997-06-30
+05490,Necoclí,1998,33584,personas,definitivo,,1998-06-30
+05490,Necoclí,1999,34036,personas,definitivo,,1999-06-30
+05490,Necoclí,2000,34483,personas,definitivo,,2000-06-30
+05490,Necoclí,2001,34900,personas,definitivo,,2001-06-30
+05490,Necoclí,2002,35310,personas,definitivo,,2002-06-30
+05490,Necoclí,2003,35705,personas,definitivo,,2003-06-30
+05490,Necoclí,2004,36095,personas,definitivo,,2004-06-30
+05490,Necoclí,2005,36466,personas,definitivo,,2005-06-30
+05490,Necoclí,2006,36835,personas,definitivo,,2006-06-30
+05490,Necoclí,2007,37227,personas,definitivo,,2007-06-30
+05490,Necoclí,2008,37618,personas,definitivo,,2008-06-30
+05490,Necoclí,2009,38019,personas,definitivo,,2009-06-30
+05490,Necoclí,2010,38457,personas,definitivo,,2010-06-30
+05490,Necoclí,2011,38885,personas,definitivo,,2011-06-30
+05490,Necoclí,2012,39305,personas,definitivo,,2012-06-30
+05490,Necoclí,2013,39617,personas,definitivo,,2013-06-30
+05490,Necoclí,2014,40069,personas,definitivo,,2014-06-30
+05490,Necoclí,2015,40508,personas,definitivo,,2015-06-30
+05490,Necoclí,2016,41016,personas,definitivo,,2016-06-30
+05490,Necoclí,2017,41526,personas,definitivo,,2017-06-30
+05490,Necoclí,2018,42279,personas,definitivo,,2018-06-30
+05490,Necoclí,2019,42626,personas,definitivo,,2019-06-30
+05490,Necoclí,2020,43061,personas,definitivo,,2020-06-30
+05490,Necoclí,2021,42976,personas,definitivo,,2021-06-30
+05490,Necoclí,2022,42809,personas,definitivo,,2022-06-30
+05490,Necoclí,2023,42628,personas,definitivo,,2023-06-30
+05490,Necoclí,2024,42718,personas,definitivo,,2024-06-30
+05490,Necoclí,2025,42569,personas,definitivo,,2025-06-30
+05490,Necoclí,2026,42372,personas,definitivo,,2026-06-30
+05659,San Juan de Urabá,1985,,personas,no_aplica,municipio_no_existia,1985-06-30
+05659,San Juan de Urabá,1986,10684,personas,definitivo,,1986-06-30
+05659,San Juan de Urabá,1987,11033,personas,definitivo,,1987-06-30
+05659,San Juan de Urabá,1988,11358,personas,definitivo,,1988-06-30
+05659,San Juan de Urabá,1989,11650,personas,definitivo,,1989-06-30
+05659,San Juan de Urabá,1990,11963,personas,definitivo,,1990-06-30
+05659,San Juan de Urabá,1991,12263,personas,definitivo,,1991-06-30
+05659,San Juan de Urabá,1992,12569,personas,definitivo,,1992-06-30
+05659,San Juan de Urabá,1993,12881,personas,definitivo,,1993-06-30
+05659,San Juan de Urabá,1994,13144,personas,definitivo,,1994-06-30
+05659,San Juan de Urabá,1995,13447,personas,definitivo,,1995-06-30
+05659,San Juan de Urabá,1996,13737,personas,definitivo,,1996-06-30
+05659,San Juan de Urabá,1997,14061,personas,definitivo,,1997-06-30
+05659,San Juan de Urabá,1998,14346,personas,definitivo,,1998-06-30
+05659,San Juan de Urabá,1999,14646,personas,definitivo,,1999-06-30
+05659,San Juan de Urabá,2000,14950,personas,definitivo,,2000-06-30
+05659,San Juan de Urabá,2001,15241,personas,definitivo,,2001-06-30
+05659,San Juan de Urabá,2002,15523,personas,definitivo,,2002-06-30
+05659,San Juan de Urabá,2003,15783,personas,definitivo,,2003-06-30
+05659,San Juan de Urabá,2004,16046,personas,definitivo,,2004-06-30
+05659,San Juan de Urabá,2005,16333,personas,definitivo,,2005-06-30
+05659,San Juan de Urabá,2006,16609,personas,definitivo,,2006-06-30
+05659,San Juan de Urabá,2007,16889,personas,definitivo,,2007-06-30
+05659,San Juan de Urabá,2008,17155,personas,definitivo,,2008-06-30
+05659,San Juan de Urabá,2009,17433,personas,definitivo,,2009-06-30
+05659,San Juan de Urabá,2010,17737,personas,definitivo,,2010-06-30
+05659,San Juan de Urabá,2011,17983,personas,definitivo,,2011-06-30
+05659,San Juan de Urabá,2012,18230,personas,definitivo,,2012-06-30
+05659,San Juan de Urabá,2013,18540,personas,definitivo,,2013-06-30
+05659,San Juan de Urabá,2014,18767,personas,definitivo,,2014-06-30
+05659,San Juan de Urabá,2015,19025,personas,definitivo,,2015-06-30
+05659,San Juan de Urabá,2016,19332,personas,definitivo,,2016-06-30
+05659,San Juan de Urabá,2017,19687,personas,definitivo,,2017-06-30
+05659,San Juan de Urabá,2018,20085,personas,definitivo,,2018-06-30
+05659,San Juan de Urabá,2019,20138,personas,definitivo,,2019-06-30
+05659,San Juan de Urabá,2020,20239,personas,definitivo,,2020-06-30
+05659,San Juan de Urabá,2021,20197,personas,definitivo,,2021-06-30
+05659,San Juan de Urabá,2022,20155,personas,definitivo,,2022-06-30
+05659,San Juan de Urabá,2023,20094,personas,definitivo,,2023-06-30
+05659,San Juan de Urabá,2024,20025,personas,definitivo,,2024-06-30
+05659,San Juan de Urabá,2025,19946,personas,definitivo,,2025-06-30
+05659,San Juan de Urabá,2026,19844,personas,definitivo,,2026-06-30
+05665,San Pedro de Urabá,1985,22725,personas,definitivo,,1985-06-30
+05665,San Pedro de Urabá,1986,23091,personas,definitivo,,1986-06-30
+05665,San Pedro de Urabá,1987,23378,personas,definitivo,,1987-06-30
+05665,San Pedro de Urabá,1988,23639,personas,definitivo,,1988-06-30
+05665,San Pedro de Urabá,1989,23880,personas,definitivo,,1989-06-30
+05665,San Pedro de Urabá,1990,24115,personas,definitivo,,1990-06-30
+05665,San Pedro de Urabá,1991,24358,personas,definitivo,,1991-06-30
+05665,San Pedro de Urabá,1992,24575,personas,definitivo,,1992-06-30
+05665,San Pedro de Urabá,1993,24814,personas,definitivo,,1993-06-30
+05665,San Pedro de Urabá,1994,25051,personas,definitivo,,1994-06-30
+05665,San Pedro de Urabá,1995,25267,personas,definitivo,,1995-06-30
+05665,San Pedro de Urabá,1996,25496,personas,definitivo,,1996-06-30
+05665,San Pedro de Urabá,1997,25782,personas,definitivo,,1997-06-30
+05665,San Pedro de Urabá,1998,26030,personas,definitivo,,1998-06-30
+05665,San Pedro de Urabá,1999,26284,personas,definitivo,,1999-06-30
+05665,San Pedro de Urabá,2000,26518,personas,definitivo,,2000-06-30
+05665,San Pedro de Urabá,2001,26749,personas,definitivo,,2001-06-30
+05665,San Pedro de Urabá,2002,26985,personas,definitivo,,2002-06-30
+05665,San Pedro de Urabá,2003,27207,personas,definitivo,,2003-06-30
+05665,San Pedro de Urabá,2004,27414,personas,definitivo,,2004-06-30
+05665,San Pedro de Urabá,2005,27625,personas,definitivo,,2005-06-30
+05665,San Pedro de Urabá,2006,27833,personas,definitivo,,2006-06-30
+05665,San Pedro de Urabá,2007,28042,personas,definitivo,,2007-06-30
+05665,San Pedro de Urabá,2008,28244,personas,definitivo,,2008-06-30
+05665,San Pedro de Urabá,2009,28475,personas,definitivo,,2009-06-30
+05665,San Pedro de Urabá,2010,28732,personas,definitivo,,2010-06-30
+05665,San Pedro de Urabá,2011,28981,personas,definitivo,,2011-06-30
+05665,San Pedro de Urabá,2012,29166,personas,definitivo,,2012-06-30
+05665,San Pedro de Urabá,2013,29359,personas,definitivo,,2013-06-30
+05665,San Pedro de Urabá,2014,29525,personas,definitivo,,2014-06-30
+05665,San Pedro de Urabá,2015,29792,personas,definitivo,,2015-06-30
+05665,San Pedro de Urabá,2016,30106,personas,definitivo,,2016-06-30
+05665,San Pedro de Urabá,2017,30431,personas,definitivo,,2017-06-30
+05665,San Pedro de Urabá,2018,30934,personas,definitivo,,2018-06-30
+05665,San Pedro de Urabá,2019,31274,personas,definitivo,,2019-06-30
+05665,San Pedro de Urabá,2020,31625,personas,definitivo,,2020-06-30
+05665,San Pedro de Urabá,2021,31876,personas,definitivo,,2021-06-30
+05665,San Pedro de Urabá,2022,32053,personas,definitivo,,2022-06-30
+05665,San Pedro de Urabá,2023,32182,personas,definitivo,,2023-06-30
+05665,San Pedro de Urabá,2024,32352,personas,definitivo,,2024-06-30
+05665,San Pedro de Urabá,2025,32471,personas,definitivo,,2025-06-30
+05665,San Pedro de Urabá,2026,32528,personas,definitivo,,2026-06-30
+05837,Turbo,1985,71053,personas,definitivo,,1985-06-30
+05837,Turbo,1986,72931,personas,definitivo,,1986-06-30
+05837,Turbo,1987,74683,personas,definitivo,,1987-06-30
+05837,Turbo,1988,76423,personas,definitivo,,1988-06-30
+05837,Turbo,1989,78154,personas,definitivo,,1989-06-30
+05837,Turbo,1990,79797,personas,definitivo,,1990-06-30
+05837,Turbo,1991,81488,personas,definitivo,,1991-06-30
+05837,Turbo,1992,83129,personas,definitivo,,1992-06-30
+05837,Turbo,1993,84719,personas,definitivo,,1993-06-30
+05837,Turbo,1994,86273,personas,definitivo,,1994-06-30
+05837,Turbo,1995,87875,personas,definitivo,,1995-06-30
+05837,Turbo,1996,89473,personas,definitivo,,1996-06-30
+05837,Turbo,1997,91229,personas,definitivo,,1997-06-30
+05837,Turbo,1998,92897,personas,definitivo,,1998-06-30
+05837,Turbo,1999,94540,personas,definitivo,,1999-06-30
+05837,Turbo,2000,96168,personas,definitivo,,2000-06-30
+05837,Turbo,2001,97704,personas,definitivo,,2001-06-30
+05837,Turbo,2002,99213,personas,definitivo,,2002-06-30
+05837,Turbo,2003,100689,personas,definitivo,,2003-06-30
+05837,Turbo,2004,102178,personas,definitivo,,2004-06-30
+05837,Turbo,2005,103592,personas,definitivo,,2005-06-30
+05837,Turbo,2006,105057,personas,definitivo,,2006-06-30
+05837,Turbo,2007,106537,personas,definitivo,,2007-06-30
+05837,Turbo,2008,108017,personas,definitivo,,2008-06-30
+05837,Turbo,2009,109496,personas,definitivo,,2009-06-30
+05837,Turbo,2010,111028,personas,definitivo,,2010-06-30
+05837,Turbo,2011,112602,personas,definitivo,,2011-06-30
+05837,Turbo,2012,114076,personas,definitivo,,2012-06-30
+05837,Turbo,2013,115542,personas,definitivo,,2013-06-30
+05837,Turbo,2014,117026,personas,definitivo,,2014-06-30
+05837,Turbo,2015,118571,personas,definitivo,,2015-06-30
+05837,Turbo,2016,120238,personas,definitivo,,2016-06-30
+05837,Turbo,2017,122168,personas,definitivo,,2017-06-30
+05837,Turbo,2018,124559,personas,definitivo,,2018-06-30
+05837,Turbo,2019,126132,personas,definitivo,,2019-06-30
+05837,Turbo,2020,127888,personas,definitivo,,2020-06-30
+05837,Turbo,2021,128586,personas,definitivo,,2021-06-30
+05837,Turbo,2022,128982,personas,definitivo,,2022-06-30
+05837,Turbo,2023,129280,personas,definitivo,,2023-06-30
+05837,Turbo,2024,130019,personas,definitivo,,2024-06-30
+05837,Turbo,2025,130233,personas,definitivo,,2025-06-30
+05837,Turbo,2026,130286,personas,definitivo,,2026-06-30
+05873,Vigía del Fuerte,1985,6668,personas,definitivo,,1985-06-30
+05873,Vigía del Fuerte,1986,6790,personas,definitivo,,1986-06-30
+05873,Vigía del Fuerte,1987,6859,personas,definitivo,,1987-06-30
+05873,Vigía del Fuerte,1988,6930,personas,definitivo,,1988-06-30
+05873,Vigía del Fuerte,1989,7010,personas,definitivo,,1989-06-30
+05873,Vigía del Fuerte,1990,7067,personas,definitivo,,1990-06-30
+05873,Vigía del Fuerte,1991,7126,personas,definitivo,,1991-06-30
+05873,Vigía del Fuerte,1992,7209,personas,definitivo,,1992-06-30
+05873,Vigía del Fuerte,1993,7254,personas,definitivo,,1993-06-30
+05873,Vigía del Fuerte,1994,7315,personas,definitivo,,1994-06-30
+05873,Vigía del Fuerte,1995,7405,personas,definitivo,,1995-06-30
+05873,Vigía del Fuerte,1996,7461,personas,definitivo,,1996-06-30
+05873,Vigía del Fuerte,1997,7566,personas,definitivo,,1997-06-30
+05873,Vigía del Fuerte,1998,7595,personas,definitivo,,1998-06-30
+05873,Vigía del Fuerte,1999,7704,personas,definitivo,,1999-06-30
+05873,Vigía del Fuerte,2000,7771,personas,definitivo,,2000-06-30
+05873,Vigía del Fuerte,2001,7863,personas,definitivo,,2001-06-30
+05873,Vigía del Fuerte,2002,7902,personas,definitivo,,2002-06-30
+05873,Vigía del Fuerte,2003,8029,personas,definitivo,,2003-06-30
+05873,Vigía del Fuerte,2004,8057,personas,definitivo,,2004-06-30
+05873,Vigía del Fuerte,2005,8118,personas,definitivo,,2005-06-30
+05873,Vigía del Fuerte,2006,8169,personas,definitivo,,2006-06-30
+05873,Vigía del Fuerte,2007,8246,personas,definitivo,,2007-06-30
+05873,Vigía del Fuerte,2008,8313,personas,definitivo,,2008-06-30
+05873,Vigía del Fuerte,2009,8362,personas,definitivo,,2009-06-30
+05873,Vigía del Fuerte,2010,8438,personas,definitivo,,2010-06-30
+05873,Vigía del Fuerte,2011,8496,personas,definitivo,,2011-06-30
+05873,Vigía del Fuerte,2012,8569,personas,definitivo,,2012-06-30
+05873,Vigía del Fuerte,2013,8651,personas,definitivo,,2013-06-30
+05873,Vigía del Fuerte,2014,8748,personas,definitivo,,2014-06-30
+05873,Vigía del Fuerte,2015,8776,personas,definitivo,,2015-06-30
+05873,Vigía del Fuerte,2016,8842,personas,definitivo,,2016-06-30
+05873,Vigía del Fuerte,2017,8962,personas,definitivo,,2017-06-30
+05873,Vigía del Fuerte,2018,9089,personas,definitivo,,2018-06-30
+05873,Vigía del Fuerte,2019,9488,personas,definitivo,,2019-06-30
+05873,Vigía del Fuerte,2020,9915,personas,definitivo,,2020-06-30
+05873,Vigía del Fuerte,2021,10239,personas,definitivo,,2021-06-30
+05873,Vigía del Fuerte,2022,10528,personas,definitivo,,2022-06-30
+05873,Vigía del Fuerte,2023,10815,personas,definitivo,,2023-06-30
+05873,Vigía del Fuerte,2024,11150,personas,definitivo,,2024-06-30
+05873,Vigía del Fuerte,2025,11430,personas,definitivo,,2025-06-30
+05873,Vigía del Fuerte,2026,11686,personas,definitivo,,2026-06-30
+ANTIOQUIA,Antioquia,1985,3994984,personas,definitivo,,1985-06-30
+ANTIOQUIA,Antioquia,1986,4073176,personas,definitivo,,1986-06-30
+ANTIOQUIA,Antioquia,1987,4152532,personas,definitivo,,1987-06-30
+ANTIOQUIA,Antioquia,1988,4231540,personas,definitivo,,1988-06-30
+ANTIOQUIA,Antioquia,1989,4309045,personas,definitivo,,1989-06-30
+ANTIOQUIA,Antioquia,1990,4384563,personas,definitivo,,1990-06-30
+ANTIOQUIA,Antioquia,1991,4458798,personas,definitivo,,1991-06-30
+ANTIOQUIA,Antioquia,1992,4532670,personas,definitivo,,1992-06-30
+ANTIOQUIA,Antioquia,1993,4607874,personas,definitivo,,1993-06-30
+ANTIOQUIA,Antioquia,1994,4679652,personas,definitivo,,1994-06-30
+ANTIOQUIA,Antioquia,1995,4753428,personas,definitivo,,1995-06-30
+ANTIOQUIA,Antioquia,1996,4828617,personas,definitivo,,1996-06-30
+ANTIOQUIA,Antioquia,1997,4904267,personas,definitivo,,1997-06-30
+ANTIOQUIA,Antioquia,1998,4979394,personas,definitivo,,1998-06-30
+ANTIOQUIA,Antioquia,1999,5053418,personas,definitivo,,1999-06-30
+ANTIOQUIA,Antioquia,2000,5125644,personas,definitivo,,2000-06-30
+ANTIOQUIA,Antioquia,2001,5195638,personas,definitivo,,2001-06-30
+ANTIOQUIA,Antioquia,2002,5263667,personas,definitivo,,2002-06-30
+ANTIOQUIA,Antioquia,2003,5330340,personas,definitivo,,2003-06-30
+ANTIOQUIA,Antioquia,2004,5396150,personas,definitivo,,2004-06-30
+ANTIOQUIA,Antioquia,2005,5460843,personas,definitivo,,2005-06-30
+ANTIOQUIA,Antioquia,2006,5528121,personas,definitivo,,2006-06-30
+ANTIOQUIA,Antioquia,2007,5595180,personas,definitivo,,2007-06-30
+ANTIOQUIA,Antioquia,2008,5662099,personas,definitivo,,2008-06-30
+ANTIOQUIA,Antioquia,2009,5730377,personas,definitivo,,2009-06-30
+ANTIOQUIA,Antioquia,2010,5800160,personas,definitivo,,2010-06-30
+ANTIOQUIA,Antioquia,2011,5869191,personas,definitivo,,2011-06-30
+ANTIOQUIA,Antioquia,2012,5935916,personas,definitivo,,2012-06-30
+ANTIOQUIA,Antioquia,2013,6001151,personas,definitivo,,2013-06-30
+ANTIOQUIA,Antioquia,2014,6066806,personas,definitivo,,2014-06-30
+ANTIOQUIA,Antioquia,2015,6134953,personas,definitivo,,2015-06-30
+ANTIOQUIA,Antioquia,2016,6211312,personas,definitivo,,2016-06-30
+ANTIOQUIA,Antioquia,2017,6296843,personas,definitivo,,2017-06-30
+ANTIOQUIA,Antioquia,2018,6407149,personas,definitivo,,2018-06-30
+ANTIOQUIA,Antioquia,2019,6518070,personas,definitivo,,2019-06-30
+ANTIOQUIA,Antioquia,2020,6642072,personas,definitivo,,2020-06-30
+ANTIOQUIA,Antioquia,2021,6721140,personas,definitivo,,2021-06-30
+ANTIOQUIA,Antioquia,2022,6777249,personas,definitivo,,2022-06-30
+ANTIOQUIA,Antioquia,2023,6826125,personas,definitivo,,2023-06-30
+ANTIOQUIA,Antioquia,2024,6880799,personas,definitivo,,2024-06-30
+ANTIOQUIA,Antioquia,2025,6928372,personas,definitivo,,2025-06-30
+ANTIOQUIA,Antioquia,2026,6963990,personas,definitivo,,2026-06-30
+ANTIOQUIA_RESTO,Antioquia sin Urabá,1985,3733191,personas,definitivo,,1985-06-30
+ANTIOQUIA_RESTO,Antioquia sin Urabá,1986,3803193,personas,definitivo,,1986-06-30
+ANTIOQUIA_RESTO,Antioquia sin Urabá,1987,3874797,personas,definitivo,,1987-06-30
+ANTIOQUIA_RESTO,Antioquia sin Urabá,1988,3946129,personas,definitivo,,1988-06-30
+ANTIOQUIA_RESTO,Antioquia sin Urabá,1989,4016089,personas,definitivo,,1989-06-30
+ANTIOQUIA_RESTO,Antioquia sin Urabá,1990,4084261,personas,definitivo,,1990-06-30
+ANTIOQUIA_RESTO,Antioquia sin Urabá,1991,4151172,personas,definitivo,,1991-06-30
+ANTIOQUIA_RESTO,Antioquia sin Urabá,1992,4217814,personas,definitivo,,1992-06-30
+ANTIOQUIA_RESTO,Antioquia sin Urabá,1993,4285773,personas,definitivo,,1993-06-30
+ANTIOQUIA_RESTO,Antioquia sin Urabá,1994,4350576,personas,definitivo,,1994-06-30
+ANTIOQUIA_RESTO,Antioquia sin Urabá,1995,4417146,personas,definitivo,,1995-06-30
+ANTIOQUIA_RESTO,Antioquia sin Urabá,1996,4485097,personas,definitivo,,1996-06-30
+ANTIOQUIA_RESTO,Antioquia sin Urabá,1997,4553091,personas,definitivo,,1997-06-30
+ANTIOQUIA_RESTO,Antioquia sin Urabá,1998,4620878,personas,definitivo,,1998-06-30
+ANTIOQUIA_RESTO,Antioquia sin Urabá,1999,4687510,personas,definitivo,,1999-06-30
+ANTIOQUIA_RESTO,Antioquia sin Urabá,2000,4752439,personas,definitivo,,2000-06-30
+ANTIOQUIA_RESTO,Antioquia sin Urabá,2001,4815367,personas,definitivo,,2001-06-30
+ANTIOQUIA_RESTO,Antioquia sin Urabá,2002,4876494,personas,definitivo,,2002-06-30
+ANTIOQUIA_RESTO,Antioquia sin Urabá,2003,4936305,personas,definitivo,,2003-06-30
+ANTIOQUIA_RESTO,Antioquia sin Urabá,2004,4995418,personas,definitivo,,2004-06-30
+ANTIOQUIA_RESTO,Antioquia sin Urabá,2005,5053452,personas,definitivo,,2005-06-30
+ANTIOQUIA_RESTO,Antioquia sin Urabá,2006,5114045,personas,definitivo,,2006-06-30
+ANTIOQUIA_RESTO,Antioquia sin Urabá,2007,5174433,personas,definitivo,,2007-06-30
+ANTIOQUIA_RESTO,Antioquia sin Urabá,2008,5234628,personas,definitivo,,2008-06-30
+ANTIOQUIA_RESTO,Antioquia sin Urabá,2009,5296104,personas,definitivo,,2009-06-30
+ANTIOQUIA_RESTO,Antioquia sin Urabá,2010,5358896,personas,definitivo,,2010-06-30
+ANTIOQUIA_RESTO,Antioquia sin Urabá,2011,5420914,personas,definitivo,,2011-06-30
+ANTIOQUIA_RESTO,Antioquia sin Urabá,2012,5480906,personas,definitivo,,2012-06-30
+ANTIOQUIA_RESTO,Antioquia sin Urabá,2013,5539586,personas,definitivo,,2013-06-30
+ANTIOQUIA_RESTO,Antioquia sin Urabá,2014,5598559,personas,definitivo,,2014-06-30
+ANTIOQUIA_RESTO,Antioquia sin Urabá,2015,5659751,personas,definitivo,,2015-06-30
+ANTIOQUIA_RESTO,Antioquia sin Urabá,2016,5728524,personas,definitivo,,2016-06-30
+ANTIOQUIA_RESTO,Antioquia sin Urabá,2017,5805701,personas,definitivo,,2017-06-30
+ANTIOQUIA_RESTO,Antioquia sin Urabá,2018,5905686,personas,definitivo,,2018-06-30
+ANTIOQUIA_RESTO,Antioquia sin Urabá,2019,6012773,personas,definitivo,,2019-06-30
+ANTIOQUIA_RESTO,Antioquia sin Urabá,2020,6132271,personas,definitivo,,2020-06-30
+ANTIOQUIA_RESTO,Antioquia sin Urabá,2021,6207928,personas,definitivo,,2021-06-30
+ANTIOQUIA_RESTO,Antioquia sin Urabá,2022,6261810,personas,definitivo,,2022-06-30
+ANTIOQUIA_RESTO,Antioquia sin Urabá,2023,6308736,personas,definitivo,,2023-06-30
+ANTIOQUIA_RESTO,Antioquia sin Urabá,2024,6361721,personas,definitivo,,2024-06-30
+ANTIOQUIA_RESTO,Antioquia sin Urabá,2025,6407406,personas,definitivo,,2025-06-30
+ANTIOQUIA_RESTO,Antioquia sin Urabá,2026,6441741,personas,definitivo,,2026-06-30
+COLOMBIA,Colombia,1985,30419892,personas,definitivo,,1985-06-30
+COLOMBIA,Colombia,1986,30980812,personas,definitivo,,1986-06-30
+COLOMBIA,Colombia,1987,31550132,personas,definitivo,,1987-06-30
+COLOMBIA,Colombia,1988,32124173,personas,definitivo,,1988-06-30
+COLOMBIA,Colombia,1989,32697847,personas,definitivo,,1989-06-30
+COLOMBIA,Colombia,1990,33268154,personas,definitivo,,1990-06-30
+COLOMBIA,Colombia,1991,33840991,personas,definitivo,,1991-06-30
+COLOMBIA,Colombia,1992,34425915,personas,definitivo,,1992-06-30
+COLOMBIA,Colombia,1993,35032308,personas,definitivo,,1993-06-30
+COLOMBIA,Colombia,1994,35629174,personas,definitivo,,1994-06-30
+COLOMBIA,Colombia,1995,36229830,personas,definitivo,,1995-06-30
+COLOMBIA,Colombia,1996,36830574,personas,definitivo,,1996-06-30
+COLOMBIA,Colombia,1997,37426532,personas,definitivo,,1997-06-30
+COLOMBIA,Colombia,1998,38012359,personas,definitivo,,1998-06-30
+COLOMBIA,Colombia,1999,38585016,personas,definitivo,,1999-06-30
+COLOMBIA,Colombia,2000,39140080,personas,definitivo,,2000-06-30
+COLOMBIA,Colombia,2001,39674811,personas,definitivo,,2001-06-30
+COLOMBIA,Colombia,2002,40190679,personas,definitivo,,2002-06-30
+COLOMBIA,Colombia,2003,40693254,personas,definitivo,,2003-06-30
+COLOMBIA,Colombia,2004,41188093,personas,definitivo,,2004-06-30
+COLOMBIA,Colombia,2005,41671878,personas,definitivo,,2005-06-30
+COLOMBIA,Colombia,2006,42170126,personas,definitivo,,2006-06-30
+COLOMBIA,Colombia,2007,42658630,personas,definitivo,,2007-06-30
+COLOMBIA,Colombia,2008,43134017,personas,definitivo,,2008-06-30
+COLOMBIA,Colombia,2009,43608630,personas,definitivo,,2009-06-30
+COLOMBIA,Colombia,2010,44086292,personas,definitivo,,2010-06-30
+COLOMBIA,Colombia,2011,44553416,personas,definitivo,,2011-06-30
+COLOMBIA,Colombia,2012,45001571,personas,definitivo,,2012-06-30
+COLOMBIA,Colombia,2013,45434942,personas,definitivo,,2013-06-30
+COLOMBIA,Colombia,2014,45866010,personas,definitivo,,2014-06-30
+COLOMBIA,Colombia,2015,46313898,personas,definitivo,,2015-06-30
+COLOMBIA,Colombia,2016,46830116,personas,definitivo,,2016-06-30
+COLOMBIA,Colombia,2017,47419200,personas,definitivo,,2017-06-30
+COLOMBIA,Colombia,2018,48258494,personas,definitivo,,2018-06-30
+COLOMBIA,Colombia,2019,49266526,personas,definitivo,,2019-06-30
+COLOMBIA,Colombia,2020,50390790,personas,definitivo,,2020-06-30
+COLOMBIA,Colombia,2021,51115637,personas,definitivo,,2021-06-30
+COLOMBIA,Colombia,2022,51643565,personas,definitivo,,2022-06-30
+COLOMBIA,Colombia,2023,52117067,personas,definitivo,,2023-06-30
+COLOMBIA,Colombia,2024,52613753,personas,definitivo,,2024-06-30
+COLOMBIA,Colombia,2025,53057212,personas,definitivo,,2025-06-30
+COLOMBIA,Colombia,2026,53399171,personas,definitivo,,2026-06-30
+REGION,Urabá,1985,261793,personas,definitivo,,1985-06-30
+REGION,Urabá,1986,269983,personas,definitivo,,1986-06-30
+REGION,Urabá,1987,277735,personas,definitivo,,1987-06-30
+REGION,Urabá,1988,285411,personas,definitivo,,1988-06-30
+REGION,Urabá,1989,292956,personas,definitivo,,1989-06-30
+REGION,Urabá,1990,300302,personas,definitivo,,1990-06-30
+REGION,Urabá,1991,307626,personas,definitivo,,1991-06-30
+REGION,Urabá,1992,314856,personas,definitivo,,1992-06-30
+REGION,Urabá,1993,322101,personas,definitivo,,1993-06-30
+REGION,Urabá,1994,329076,personas,definitivo,,1994-06-30
+REGION,Urabá,1995,336282,personas,definitivo,,1995-06-30
+REGION,Urabá,1996,343520,personas,definitivo,,1996-06-30
+REGION,Urabá,1997,351176,personas,definitivo,,1997-06-30
+REGION,Urabá,1998,358516,personas,definitivo,,1998-06-30
+REGION,Urabá,1999,365908,personas,definitivo,,1999-06-30
+REGION,Urabá,2000,373205,personas,definitivo,,2000-06-30
+REGION,Urabá,2001,380271,personas,definitivo,,2001-06-30
+REGION,Urabá,2002,387173,personas,definitivo,,2002-06-30
+REGION,Urabá,2003,394035,personas,definitivo,,2003-06-30
+REGION,Urabá,2004,400732,personas,definitivo,,2004-06-30
+REGION,Urabá,2005,407391,personas,definitivo,,2005-06-30
+REGION,Urabá,2006,414076,personas,definitivo,,2006-06-30
+REGION,Urabá,2007,420747,personas,definitivo,,2007-06-30
+REGION,Urabá,2008,427471,personas,definitivo,,2008-06-30
+REGION,Urabá,2009,434273,personas,definitivo,,2009-06-30
+REGION,Urabá,2010,441264,personas,definitivo,,2010-06-30
+REGION,Urabá,2011,448277,personas,definitivo,,2011-06-30
+REGION,Urabá,2012,455010,personas,definitivo,,2012-06-30
+REGION,Urabá,2013,461565,personas,definitivo,,2013-06-30
+REGION,Urabá,2014,468247,personas,definitivo,,2014-06-30
+REGION,Urabá,2015,475202,personas,definitivo,,2015-06-30
+REGION,Urabá,2016,482788,personas,definitivo,,2016-06-30
+REGION,Urabá,2017,491142,personas,definitivo,,2017-06-30
+REGION,Urabá,2018,501463,personas,definitivo,,2018-06-30
+REGION,Urabá,2019,505297,personas,definitivo,,2019-06-30
+REGION,Urabá,2020,509801,personas,definitivo,,2020-06-30
+REGION,Urabá,2021,513212,personas,definitivo,,2021-06-30
+REGION,Urabá,2022,515439,personas,definitivo,,2022-06-30
+REGION,Urabá,2023,517389,personas,definitivo,,2023-06-30
+REGION,Urabá,2024,519078,personas,definitivo,,2024-06-30
+REGION,Urabá,2025,520966,personas,definitivo,,2025-06-30
+REGION,Urabá,2026,522249,personas,definitivo,,2026-06-30

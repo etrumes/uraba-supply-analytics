@@ -1,0 +1,24 @@
+﻿# Indicador: Pobreza multidimensional (IPM)
+# Definición: Porcentaje de personas que viven en hogares con carencias en educación, niñez y juventud, trabajo, salud o vivienda, según el Censo 2018.
+# Fuente: Departamento Nacional de Planeación (DNP) · TerriData · Indicadores territoriales | Fecha de corte: la de cada fila
+# Origen: https://terridata.dnp.gov.co/index-app.html#/descargas | Procesado por Uraba.org el 2026-10-15 (carga dnp-terridata-20261015T0010)
+# Licencia de la fuente: Política de datos abiertos del DNP: se pueden usar, transformar y redistribuir los datos citando la fuente (terridata.dnp.gov.co, sección Privacidad).
+# Licencia de estos datos: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/deed.es). Cite a Uraba.org y a la fuente.
+# Limitaciones: Es una foto de 2018: no dice cómo está hoy el municipio. Mide carencias del hogar, no ingresos: la pobreza por ingresos del DANE no se publica por municipio. Una tasa no se suma: no hay cifra de Urabá sin la población de cada municipio.
+# Cita sugerida: Uraba.org (2026), a partir de Departamento Nacional de Planeación (DNP). https://uraba.org/datos/indicadores/pobreza-ipm-censal
+# Un valor vacío es «sin dato» (ver motivo_sin_dato), nunca cero. Decimales con punto.
+codigo_divipola,territorio,periodo,valor,unidad,estado_dato,motivo_sin_dato,fecha_corte
+05045,Apartadó,2018,28.0,porcentaje,definitivo,,2018-12-31
+05051,Arboletes,2018,59.1,porcentaje,definitivo,,2018-12-31
+05147,Carepa,2018,34.4,porcentaje,definitivo,,2018-12-31
+05172,Chigorodó,2018,37.7,porcentaje,definitivo,,2018-12-31
+05475,Murindó,2018,81.5,porcentaje,definitivo,,2018-12-31
+05480,Mutatá,2018,57.8,porcentaje,definitivo,,2018-12-31
+05490,Necoclí,2018,62.7,porcentaje,definitivo,,2018-12-31
+05659,San Juan de Urabá,2018,61.1,porcentaje,definitivo,,2018-12-31
+05665,San Pedro de Urabá,2018,62.3,porcentaje,definitivo,,2018-12-31
+05837,Turbo,2018,49.9,porcentaje,definitivo,,2018-12-31
+05873,Vigía del Fuerte,2018,76.1,porcentaje,definitivo,,2018-12-31
+ANTIOQUIA,Antioquia,2018,21.55,porcentaje,definitivo,,2018-12-31
+COLOMBIA,Colombia,2018,25.62,porcentaje,definitivo,,2018-12-31
+REGION,Urabá,2018,,porcentaje,no_aplica,no_agregable,2018-12-31
